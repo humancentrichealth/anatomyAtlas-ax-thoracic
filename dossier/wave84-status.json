@@ -1,0 +1,9 @@
+{
+  "job": "AX-THORACIC",
+  "assetId": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Gross skeletal calibration uses CT-based calipers from the single adult Visible Human Female subject in BoneHub. The native T1 through T12 series includes eleven occupied teaching discs, a continuous vertebral canal, bilateral T6 through T7 foraminal sections, and the registered intact and dissection section pair.",
+  "openScope": "Discs, endplate contact patches, and focal facet capsules are analytic teaching geometry. Population averages and donor-specific soft-tissue segmentation are outside the evidence. The remaining foramina are measured open osseous routes. Neural contents, variant anatomy, tissue mechanics, and clinical validation remain outside scope.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4"
+}

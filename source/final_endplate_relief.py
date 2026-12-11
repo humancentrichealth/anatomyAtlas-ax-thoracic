@@ -1,0 +1,11 @@
+from pathlib import Path
+p=Path("author.py")
+s=p.read_text(encoding="utf-8-sig").replace('R=ROOT/"facets-native"','R=ROOT/"release-native"')
+s=s.replace('endpoint,rx,rz in contact_pads','endpoint,rx,rz,guard in contact_pads').replace('rx*1.055+.0032','rx*1.055+guard').replace('rz*1.055+.0032','rz*1.055+guard')
+p.write_text(s,encoding="utf-8")
+p=Path("construct.py")
+s=p.read_text(encoding="utf-8-sig")
+s=s.replace('d["yUpper"],0.0,d["rX"],d["rZ"]))','d["yUpper"],0.0,d["rX"],d["rZ"],.006 if level in (1,2,8) else .0032))')
+s=s.replace('d["yLower"],1.0,d["rX"],d["rZ"]))','d["yLower"],1.0,d["rX"],d["rZ"],.006 if level in (1,2,8) else .0032))')
+s=s.replace('case["rx"],case["rz"]))','case["rx"],case["rz"],.0032))')
+p.write_text(s,encoding="utf-8")

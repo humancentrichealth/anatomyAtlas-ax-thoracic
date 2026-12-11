@@ -1,0 +1,1423 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "AX-THORACIC",
+  "assetId": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4",
+  "producer": "w77-p7-ax-thoracic-t1-t12-complete-discs",
+  "memberKey": "outputs/female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.10d",
+  "primarySha256": "f57af398fc6d88ffe0bc24154b1bf57e6b21f63de22e7ffc57e8d2e90c603678",
+  "primary10D": {
+    "sha256": "f57af398fc6d88ffe0bc24154b1bf57e6b21f63de22e7ffc57e8d2e90c603678",
+    "archetype_entity_id": "1a3e43cfb6aa030c08966c49d7df8709",
+    "bytes": 2663680,
+    "typed": {
+      "0x304": 1,
+      "0x305": 4,
+      "0x306": 1,
+      "0x307": 1
+    },
+    "section_types": {
+      "0x01": 2249680,
+      "0x07": 154,
+      "0x08": 33958,
+      "0x0f": 448,
+      "0x10": 4576,
+      "0x12": 64,
+      "0x18": 374464
+    },
+    "has_sdfb": true,
+    "has_holo": true,
+    "has_cbld": true,
+    "has_aref": false,
+    "has_iovr": false,
+    "has_inst": false,
+    "has_skl2": true,
+    "holo_magic": "HOLO",
+    "sdfb_magic": "SDFB",
+    "cbld_magic": "CBLD",
+    "inline_mesh": true,
+    "mesh_vertex_count": 224964,
+    "mesh_triangle_count": 74988
+  },
+  "strictHmc": {
+    "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/strict/female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.hmc",
+    "sha256": "35cda568d9537d48b85c27959dab30ee2c8d7a36dccae6d6014e2aaef4731baa",
+    "bytes": 66555512
+  },
+  "hmc": {
+    "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.hmc",
+    "sha256": "35cda568d9537d48b85c27959dab30ee2c8d7a36dccae6d6014e2aaef4731baa",
+    "bytes": 66555512
+  },
+  "reopenMatch": true,
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#thoracic-t1-t12-continuous-vertebral-canal-lumen": {
+      "member": "outputs/sections/axial-t6-native-vertebral-canal.json",
+      "sourceSha256": "937dfc53269c9b773fa5a4d6e18268b11bacee77d470486e93b47a4ddc66780b",
+      "fieldSha256": "5f6ecf6cbc29b58da7536ba35c622347d99d9aaba203305bf006295175945795",
+      "mode": "enclosed",
+      "genuineLumenTriangles": 2210,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-adjudicated-cut-replay.json",
+        "sha256": "3d735aa1f861e6a973f452f9ea60dd467aa76c55eb2d402da4f08a66a63213b6",
+        "bytes": 10531
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-geometry-readback.json",
+          "sha256": "0668c4629325db0859d4ccaa6e86f1a8107a7b03ddadbd57ee5d30c86acfef43",
+          "bytes": 23633
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-model-validation.json",
+          "sha256": "f09e659f3ef6b8ea3206b4df887fd445a75a69807874686ac455e30ffee01438",
+          "bytes": 7771
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-output-verification.log",
+          "sha256": "10d4b74d746b35664d43eb851005e645f1594b5406088ffed3610de29fd27821",
+          "bytes": 10094
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/semantic-readback.json",
+          "sha256": "bfbc1ecbde80bbe0b19aa17988ea89e9f01f7f974060491eb31fec2d91e969cf",
+          "bytes": 72263
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/occupied-nucleus-cutaway-receipt.json",
+          "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d",
+          "bytes": 3396
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-strict.log",
+          "sha256": "1a51349f443525611dd2ea7651f5678eba3a2898caa9747a4cfca9add9f737d7",
+          "bytes": 498
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/bilateral-foraminal-capsular-contact.json",
+          "sha256": "d607f6fd803df28b5e43381d2a684f3cfec7b33895820b694cbef2293940a933",
+          "bytes": 95307
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/right-transverse-refinement.json",
+          "sha256": "c2c4553ee49141d969e2a6fb30945e45e7ad37dd7fe67a2560f09f1ddda03e5e",
+          "bytes": 4982
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/exact-foraminal-union-contours.json",
+          "sha256": "b4b8f501eb7a76ca7137c3083f58d9e3284f263b9f65447a9f810a97c797ff51",
+          "bytes": 100259
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-disc-and-endplate-audit.json",
+          "sha256": "5dfa3a21506b212626b1e90c08bb264310bbabe5ca8f77d717d8710d6b245145",
+          "bytes": 30613
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-adjudicated-cut-replay.json",
+          "sha256": "3d735aa1f861e6a973f452f9ea60dd467aa76c55eb2d402da4f08a66a63213b6",
+          "bytes": 10531
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/endplate-contact-areas.json",
+          "sha256": "2e6a7b4b63fd293edf1412594317ca11dc813d2585f5631744a3626a0f26afe2",
+          "bytes": 6800
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-bilateral-foraminal-corridors.json",
+          "sha256": "af79ebc53832e3a4df648adf25a8d36d7e7914c96443c5f239e02f4082317543",
+          "bytes": 200046
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/signed-routes-and-occupied-contrast.json",
+          "sha256": "a3c926a72ea785334d62cb8628f993b5b865c337db6530f708535745100a2823",
+          "bytes": 13433
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/physical-crossing-classification.json",
+          "sha256": "29ad91f5ee89f4bffc2239062313fff717b98fa7d45a2dc5079233bb15e3acbf",
+          "bytes": 840
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#thoracic-intervertebral-foraminal-exit-lumen": {
+      "member": "outputs/sections/left-t6-t7-foramen-same-frame-lateral-window.json",
+      "sourceSha256": "eb87520d8b26047e0000a437417eb5fc041243ddf20d5090a50d867821eb8d0b",
+      "fieldSha256": "36945d18242150740f6b05d416e91ec6d7c856df2be21a9945a7cb1464def2ee",
+      "mode": "enclosed",
+      "genuineLumenTriangles": 1678,
+      "excludedBoundaryTriangles": 32,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-adjudicated-cut-replay.json",
+        "sha256": "3d735aa1f861e6a973f452f9ea60dd467aa76c55eb2d402da4f08a66a63213b6",
+        "bytes": 10531
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-geometry-readback.json",
+          "sha256": "0668c4629325db0859d4ccaa6e86f1a8107a7b03ddadbd57ee5d30c86acfef43",
+          "bytes": 23633
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-model-validation.json",
+          "sha256": "f09e659f3ef6b8ea3206b4df887fd445a75a69807874686ac455e30ffee01438",
+          "bytes": 7771
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-output-verification.log",
+          "sha256": "10d4b74d746b35664d43eb851005e645f1594b5406088ffed3610de29fd27821",
+          "bytes": 10094
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/semantic-readback.json",
+          "sha256": "bfbc1ecbde80bbe0b19aa17988ea89e9f01f7f974060491eb31fec2d91e969cf",
+          "bytes": 72263
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/occupied-nucleus-cutaway-receipt.json",
+          "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d",
+          "bytes": 3396
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-strict.log",
+          "sha256": "1a51349f443525611dd2ea7651f5678eba3a2898caa9747a4cfca9add9f737d7",
+          "bytes": 498
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/bilateral-foraminal-capsular-contact.json",
+          "sha256": "d607f6fd803df28b5e43381d2a684f3cfec7b33895820b694cbef2293940a933",
+          "bytes": 95307
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/right-transverse-refinement.json",
+          "sha256": "c2c4553ee49141d969e2a6fb30945e45e7ad37dd7fe67a2560f09f1ddda03e5e",
+          "bytes": 4982
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/exact-foraminal-union-contours.json",
+          "sha256": "b4b8f501eb7a76ca7137c3083f58d9e3284f263b9f65447a9f810a97c797ff51",
+          "bytes": 100259
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-disc-and-endplate-audit.json",
+          "sha256": "5dfa3a21506b212626b1e90c08bb264310bbabe5ca8f77d717d8710d6b245145",
+          "bytes": 30613
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-adjudicated-cut-replay.json",
+          "sha256": "3d735aa1f861e6a973f452f9ea60dd467aa76c55eb2d402da4f08a66a63213b6",
+          "bytes": 10531
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/endplate-contact-areas.json",
+          "sha256": "2e6a7b4b63fd293edf1412594317ca11dc813d2585f5631744a3626a0f26afe2",
+          "bytes": 6800
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-bilateral-foraminal-corridors.json",
+          "sha256": "af79ebc53832e3a4df648adf25a8d36d7e7914c96443c5f239e02f4082317543",
+          "bytes": 200046
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/signed-routes-and-occupied-contrast.json",
+          "sha256": "a3c926a72ea785334d62cb8628f993b5b865c337db6530f708535745100a2823",
+          "bytes": 13433
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/physical-crossing-classification.json",
+          "sha256": "29ad91f5ee89f4bffc2239062313fff717b98fa7d45a2dc5079233bb15e3acbf",
+          "bytes": 840
+        }
+      ],
+      "counterparts": [
+        {
+          "member": "outputs/sections/right-t6-t7-foramen-same-frame-lateral-window.json",
+          "sourceSha256": "eb87520d8b26047e0000a437417eb5fc041243ddf20d5090a50d867821eb8d0b",
+          "fieldSha256": "36945d18242150740f6b05d416e91ec6d7c856df2be21a9945a7cb1464def2ee",
+          "mode": "enclosed",
+          "genuineLumenTriangles": 1374,
+          "excludedBoundaryTriangles": 28,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-adjudicated-cut-replay.json",
+            "sha256": "3d735aa1f861e6a973f452f9ea60dd467aa76c55eb2d402da4f08a66a63213b6",
+            "bytes": 10531
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-geometry-readback.json",
+              "sha256": "0668c4629325db0859d4ccaa6e86f1a8107a7b03ddadbd57ee5d30c86acfef43",
+              "bytes": 23633
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-model-validation.json",
+              "sha256": "f09e659f3ef6b8ea3206b4df887fd445a75a69807874686ac455e30ffee01438",
+              "bytes": 7771
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-output-verification.log",
+              "sha256": "10d4b74d746b35664d43eb851005e645f1594b5406088ffed3610de29fd27821",
+              "bytes": 10094
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/semantic-readback.json",
+              "sha256": "bfbc1ecbde80bbe0b19aa17988ea89e9f01f7f974060491eb31fec2d91e969cf",
+              "bytes": 72263
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/occupied-nucleus-cutaway-receipt.json",
+              "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d",
+              "bytes": 3396
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-strict.log",
+              "sha256": "1a51349f443525611dd2ea7651f5678eba3a2898caa9747a4cfca9add9f737d7",
+              "bytes": 498
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/bilateral-foraminal-capsular-contact.json",
+              "sha256": "d607f6fd803df28b5e43381d2a684f3cfec7b33895820b694cbef2293940a933",
+              "bytes": 95307
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/right-transverse-refinement.json",
+              "sha256": "c2c4553ee49141d969e2a6fb30945e45e7ad37dd7fe67a2560f09f1ddda03e5e",
+              "bytes": 4982
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/exact-foraminal-union-contours.json",
+              "sha256": "b4b8f501eb7a76ca7137c3083f58d9e3284f263b9f65447a9f810a97c797ff51",
+              "bytes": 100259
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-disc-and-endplate-audit.json",
+              "sha256": "5dfa3a21506b212626b1e90c08bb264310bbabe5ca8f77d717d8710d6b245145",
+              "bytes": 30613
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-adjudicated-cut-replay.json",
+              "sha256": "3d735aa1f861e6a973f452f9ea60dd467aa76c55eb2d402da4f08a66a63213b6",
+              "bytes": 10531
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/endplate-contact-areas.json",
+              "sha256": "2e6a7b4b63fd293edf1412594317ca11dc813d2585f5631744a3626a0f26afe2",
+              "bytes": 6800
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-bilateral-foraminal-corridors.json",
+              "sha256": "af79ebc53832e3a4df648adf25a8d36d7e7914c96443c5f239e02f4082317543",
+              "bytes": 200046
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/signed-routes-and-occupied-contrast.json",
+              "sha256": "a3c926a72ea785334d62cb8628f993b5b865c337db6530f708535745100a2823",
+              "bytes": 13433
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/physical-crossing-classification.json",
+              "sha256": "29ad91f5ee89f4bffc2239062313fff717b98fa7d45a2dc5079233bb15e3acbf",
+              "bytes": 840
+            }
+          ],
+          "side": "right",
+          "opposingFacetInsertionEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/bilateral-foraminal-capsular-contact.json",
+            "sha256": "d607f6fd803df28b5e43381d2a684f3cfec7b33895820b694cbef2293940a933",
+            "bytes": 95307
+          }
+        }
+      ],
+      "side": "left",
+      "bothSignedRoutes": {
+        "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/signed-routes-and-occupied-contrast.json",
+        "sha256": "a3c926a72ea785334d62cb8628f993b5b865c337db6530f708535745100a2823",
+        "bytes": 13433
+      }
+    },
+    "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#thoracic-intervertebral-nucleus-pulposus-lumen": {
+      "member": "outputs/sections/t6-t7-enucleated-disc-same-frame-sagittal-interface.json",
+      "sourceSha256": "831959d28175a749eed9fc892d3cf7bd9f579d4bb2d96f19c36e3fdf556dd314",
+      "fieldSha256": "8cf88d6f29ade58db1bb6bde039d5534ecfc195e6d8fed8f7714a359281ee4bc",
+      "mode": "occupied-interface",
+      "genuineLumenTriangles": 16366,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-adjudicated-cut-replay.json",
+        "sha256": "3d735aa1f861e6a973f452f9ea60dd467aa76c55eb2d402da4f08a66a63213b6",
+        "bytes": 10531
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-geometry-readback.json",
+          "sha256": "0668c4629325db0859d4ccaa6e86f1a8107a7b03ddadbd57ee5d30c86acfef43",
+          "bytes": 23633
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-model-validation.json",
+          "sha256": "f09e659f3ef6b8ea3206b4df887fd445a75a69807874686ac455e30ffee01438",
+          "bytes": 7771
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-output-verification.log",
+          "sha256": "10d4b74d746b35664d43eb851005e645f1594b5406088ffed3610de29fd27821",
+          "bytes": 10094
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/semantic-readback.json",
+          "sha256": "bfbc1ecbde80bbe0b19aa17988ea89e9f01f7f974060491eb31fec2d91e969cf",
+          "bytes": 72263
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/occupied-nucleus-cutaway-receipt.json",
+          "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d",
+          "bytes": 3396
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-strict.log",
+          "sha256": "1a51349f443525611dd2ea7651f5678eba3a2898caa9747a4cfca9add9f737d7",
+          "bytes": 498
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/bilateral-foraminal-capsular-contact.json",
+          "sha256": "d607f6fd803df28b5e43381d2a684f3cfec7b33895820b694cbef2293940a933",
+          "bytes": 95307
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/right-transverse-refinement.json",
+          "sha256": "c2c4553ee49141d969e2a6fb30945e45e7ad37dd7fe67a2560f09f1ddda03e5e",
+          "bytes": 4982
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/exact-foraminal-union-contours.json",
+          "sha256": "b4b8f501eb7a76ca7137c3083f58d9e3284f263b9f65447a9f810a97c797ff51",
+          "bytes": 100259
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-disc-and-endplate-audit.json",
+          "sha256": "5dfa3a21506b212626b1e90c08bb264310bbabe5ca8f77d717d8710d6b245145",
+          "bytes": 30613
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-adjudicated-cut-replay.json",
+          "sha256": "3d735aa1f861e6a973f452f9ea60dd467aa76c55eb2d402da4f08a66a63213b6",
+          "bytes": 10531
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/endplate-contact-areas.json",
+          "sha256": "2e6a7b4b63fd293edf1412594317ca11dc813d2585f5631744a3626a0f26afe2",
+          "bytes": 6800
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-bilateral-foraminal-corridors.json",
+          "sha256": "af79ebc53832e3a4df648adf25a8d36d7e7914c96443c5f239e02f4082317543",
+          "bytes": 200046
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/signed-routes-and-occupied-contrast.json",
+          "sha256": "a3c926a72ea785334d62cb8628f993b5b865c337db6530f708535745100a2823",
+          "bytes": 13433
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/physical-crossing-classification.json",
+          "sha256": "29ad91f5ee89f4bffc2239062313fff717b98fa7d45a2dc5079233bb15e3acbf",
+          "bytes": 840
+        }
+      ],
+      "intactPrimarySha256": "f57af398fc6d88ffe0bc24154b1bf57e6b21f63de22e7ffc57e8d2e90c603678",
+      "intactTissueSection": "outputs/sections/t6-t7-intact-nucleus-same-frame-sagittal-tissue.json",
+      "intactTissueSourceSha256": "432df326417b9c45efbf1948ef3e7736d0e7971bf6120a293e2cf953a0768f93",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#intact-nucleus-pulposus-tissue",
+      "qualifiedIntactTissueTriangles": 32918,
+      "radialDepth": [
+        0,
+        0.52
+      ],
+      "nativeIntactSourceSha256": "432df326417b9c45efbf1948ef3e7736d0e7971bf6120a293e2cf953a0768f93",
+      "registeredLocalMember": "outputs/registered-sources/intact-local.10d",
+      "registeredLocalSha256": "c84db071c413e2342ffd5159c2971f9315c32fc4ba5648ef650bc4d6a07c635a",
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/occupied-nucleus-cutaway-receipt.json",
+        "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d",
+        "bytes": 3396
+      },
+      "sameCoordinateInterfaceProof": {
+        "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/occupied-nucleus-cutaway-receipt.json",
+        "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d",
+        "bytes": 3396
+      },
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/occupied-nucleus-cutaway-receipt.json",
+        "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d",
+        "bytes": 3396
+      }
+    }
+  },
+  "reviewedScope": [
+    "Gross skeletal calibration uses CT-based calipers from the single adult Visible Human Female subject in BoneHub. The native T1 through T12 series includes eleven occupied teaching discs, a continuous vertebral canal, bilateral T6 through T7 foraminal sections, and the registered intact and dissection section pair."
+  ],
+  "openScope": [
+    "Discs, endplate contact patches, and focal facet capsules are analytic teaching geometry. Population averages and donor-specific soft-tissue segmentation are outside the evidence. The remaining foramina are measured open osseous routes. Neural contents, variant anatomy, tissue mechanics, and clinical validation remain outside scope."
+  ],
+  "exactPlaneReviews": {
+    "midsagittal-t1-t12-vertebrae-and-discs": {
+      "member": "outputs/diagnostics/midsagittal-t1-t12-vertebrae-and-discs.json",
+      "planeABCD": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "coronal-t1-t12-pedicles-and-costovertebral-facets": {
+      "member": "outputs/diagnostics/coronal-t1-t12-pedicles-and-costovertebral-facets.json",
+      "planeABCD": [
+        0,
+        0,
+        1,
+        -0.0024
+      ]
+    },
+    "axial-t6-vertebral-foramen-and-demifacets": {
+      "member": "outputs/diagnostics/axial-t6-vertebral-foramen-and-demifacets.json",
+      "planeABCD": [
+        0,
+        1,
+        0,
+        -0.00016
+      ]
+    }
+  },
+  "cavityIriGate": {
+    "passConfirmed": true,
+    "rig": [
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4",
+        "slot": 0,
+        "parent": 65535
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t1",
+        "slot": 1,
+        "parent": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t2",
+        "slot": 2,
+        "parent": 1
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t3",
+        "slot": 3,
+        "parent": 2
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t4",
+        "slot": 4,
+        "parent": 3
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t5",
+        "slot": 5,
+        "parent": 4
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t6",
+        "slot": 6,
+        "parent": 5
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t7",
+        "slot": 7,
+        "parent": 6
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t8",
+        "slot": 8,
+        "parent": 7
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t9",
+        "slot": 9,
+        "parent": 8
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t10",
+        "slot": 10,
+        "parent": 9
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t11",
+        "slot": 11,
+        "parent": 10
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t12",
+        "slot": 12,
+        "parent": 11
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t1-t2-occupied-disc",
+        "slot": 13,
+        "parent": 1
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t2-t3-occupied-disc",
+        "slot": 14,
+        "parent": 2
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t3-t4-occupied-disc",
+        "slot": 15,
+        "parent": 3
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t4-t5-occupied-disc",
+        "slot": 16,
+        "parent": 4
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t5-t6-occupied-disc",
+        "slot": 17,
+        "parent": 5
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t6-t7-occupied-disc",
+        "slot": 18,
+        "parent": 6
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t7-t8-occupied-disc",
+        "slot": 19,
+        "parent": 7
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t8-t9-occupied-disc",
+        "slot": 20,
+        "parent": 8
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t9-t10-occupied-disc",
+        "slot": 21,
+        "parent": 9
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t10-t11-occupied-disc",
+        "slot": 22,
+        "parent": 10
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#t11-t12-occupied-disc",
+        "slot": 23,
+        "parent": 11
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#thoracic-t1-t12-continuous-vertebral-canal-lumen",
+        "slot": 24,
+        "parent": 6
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#thoracic-intervertebral-nucleus-pulposus-lumen",
+        "slot": 25,
+        "parent": 6
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#thoracic-intervertebral-foraminal-exit-lumen",
+        "slot": 26,
+        "parent": 6
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#left-t1-t2-foraminal-route",
+        "slot": 27,
+        "parent": 1
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#right-t1-t2-foraminal-route",
+        "slot": 28,
+        "parent": 1
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#left-t2-t3-foraminal-route",
+        "slot": 29,
+        "parent": 2
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#right-t2-t3-foraminal-route",
+        "slot": 30,
+        "parent": 2
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#left-t3-t4-foraminal-route",
+        "slot": 31,
+        "parent": 3
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#right-t3-t4-foraminal-route",
+        "slot": 32,
+        "parent": 3
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#left-t4-t5-foraminal-route",
+        "slot": 33,
+        "parent": 4
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#right-t4-t5-foraminal-route",
+        "slot": 34,
+        "parent": 4
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#left-t5-t6-foraminal-route",
+        "slot": 35,
+        "parent": 5
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#right-t5-t6-foraminal-route",
+        "slot": 36,
+        "parent": 5
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#left-t6-t7-foraminal-route",
+        "slot": 37,
+        "parent": 6
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#right-t6-t7-foraminal-route",
+        "slot": 38,
+        "parent": 6
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#left-t7-t8-foraminal-route",
+        "slot": 39,
+        "parent": 7
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#right-t7-t8-foraminal-route",
+        "slot": 40,
+        "parent": 7
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#left-t8-t9-foraminal-route",
+        "slot": 41,
+        "parent": 8
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#right-t8-t9-foraminal-route",
+        "slot": 42,
+        "parent": 8
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#left-t9-t10-foraminal-route",
+        "slot": 43,
+        "parent": 9
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#right-t9-t10-foraminal-route",
+        "slot": 44,
+        "parent": 9
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#left-t10-t11-foraminal-route",
+        "slot": 45,
+        "parent": 10
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#right-t10-t11-foraminal-route",
+        "slot": 46,
+        "parent": 10
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#left-t11-t12-foraminal-route",
+        "slot": 47,
+        "parent": 11
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#right-t11-t12-foraminal-route",
+        "slot": 48,
+        "parent": 11
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-1-nucleus",
+        "slot": 49,
+        "parent": 13
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-1-cartilaginous-endplate-and-annulus",
+        "slot": 50,
+        "parent": 13
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-2-nucleus",
+        "slot": 51,
+        "parent": 14
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-2-cartilaginous-endplate-and-annulus",
+        "slot": 52,
+        "parent": 14
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-3-nucleus",
+        "slot": 53,
+        "parent": 15
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-3-cartilaginous-endplate-and-annulus",
+        "slot": 54,
+        "parent": 15
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-4-nucleus",
+        "slot": 55,
+        "parent": 16
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-4-cartilaginous-endplate-and-annulus",
+        "slot": 56,
+        "parent": 16
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-5-nucleus",
+        "slot": 57,
+        "parent": 17
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-5-cartilaginous-endplate-and-annulus",
+        "slot": 58,
+        "parent": 17
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-6-nucleus",
+        "slot": 59,
+        "parent": 18
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-6-cartilaginous-endplate-and-annulus",
+        "slot": 60,
+        "parent": 18
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-7-nucleus",
+        "slot": 61,
+        "parent": 19
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-7-cartilaginous-endplate-and-annulus",
+        "slot": 62,
+        "parent": 19
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-8-nucleus",
+        "slot": 63,
+        "parent": 20
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-8-cartilaginous-endplate-and-annulus",
+        "slot": 64,
+        "parent": 20
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-9-nucleus",
+        "slot": 65,
+        "parent": 21
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-9-cartilaginous-endplate-and-annulus",
+        "slot": 66,
+        "parent": 21
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-10-nucleus",
+        "slot": 67,
+        "parent": 22
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-10-cartilaginous-endplate-and-annulus",
+        "slot": 68,
+        "parent": 22
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-11-nucleus",
+        "slot": 69,
+        "parent": 23
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2:r4#disc-11-cartilaginous-endplate-and-annulus",
+        "slot": 70,
+        "parent": 23
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave63/thoracic-t1-t12-cortical-r3/geometry-probe-j/donor-metrology.json",
+      "sha256": "096b1fc92ce522ea72aaa54b3de032abc9230bc46df12d738fa9a4eae935cb81",
+      "bytes": 27219
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.10d",
+      "sha256": "f57af398fc6d88ffe0bc24154b1bf57e6b21f63de22e7ffc57e8d2e90c603678",
+      "bytes": 2663680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.sdfb",
+      "sha256": "0711f5164dd65d9b877ff6ac533c590dc6eb893848c142a2bae233cbc925a8e7",
+      "bytes": 374464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.hmc",
+      "sha256": "35cda568d9537d48b85c27959dab30ee2c8d7a36dccae6d6014e2aaef4731baa",
+      "bytes": 66555512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/element.q42",
+      "sha256": "55148fe79d61cacc7a276a9c89b660cbbc0ce1d103faee592eaf57d0b5b6d841",
+      "bytes": 20218
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.q42",
+      "sha256": "71fa379503d9dccae0e73960062c6fa66d5ac4220754df1a434b9d157d9faba4",
+      "bytes": 20218
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/preview/front-view-assumed.png",
+      "sha256": "a3436811c9c120a2668609458cdc67bcd244d32a6767c9ad525cc7a0f491fef9",
+      "bytes": 299135
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/preview/side-view-assumed.png",
+      "sha256": "9a04cf98c399e47f2d5b8b064809189e26e4b5c486dd67e3ef774347373392a6",
+      "bytes": 375647
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/preview/three-quarter-view-assumed.png",
+      "sha256": "2bc1cd49f08ffc08ae1b86ee988ca5babb9d6deda9e40edd30954071729b8eba",
+      "bytes": 353500
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/strict/female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.hmc",
+      "sha256": "35cda568d9537d48b85c27959dab30ee2c8d7a36dccae6d6014e2aaef4731baa",
+      "bytes": 66555512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-geometry-readback.json",
+      "sha256": "0668c4629325db0859d4ccaa6e86f1a8107a7b03ddadbd57ee5d30c86acfef43",
+      "bytes": 23633
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-model-validation.json",
+      "sha256": "f09e659f3ef6b8ea3206b4df887fd445a75a69807874686ac455e30ffee01438",
+      "bytes": 7771
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-output-verification.log",
+      "sha256": "10d4b74d746b35664d43eb851005e645f1594b5406088ffed3610de29fd27821",
+      "bytes": 10094
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/semantic-readback.json",
+      "sha256": "bfbc1ecbde80bbe0b19aa17988ea89e9f01f7f974060491eb31fec2d91e969cf",
+      "bytes": 72263
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/occupied-nucleus-cutaway-receipt.json",
+      "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d",
+      "bytes": 3396
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/native-strict.log",
+      "sha256": "1a51349f443525611dd2ea7651f5678eba3a2898caa9747a4cfca9add9f737d7",
+      "bytes": 498
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/bilateral-foraminal-capsular-contact.json",
+      "sha256": "d607f6fd803df28b5e43381d2a684f3cfec7b33895820b694cbef2293940a933",
+      "bytes": 95307
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/right-transverse-refinement.json",
+      "sha256": "c2c4553ee49141d969e2a6fb30945e45e7ad37dd7fe67a2560f09f1ddda03e5e",
+      "bytes": 4982
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/exact-foraminal-union-contours.json",
+      "sha256": "b4b8f501eb7a76ca7137c3083f58d9e3284f263b9f65447a9f810a97c797ff51",
+      "bytes": 100259
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-disc-and-endplate-audit.json",
+      "sha256": "5dfa3a21506b212626b1e90c08bb264310bbabe5ca8f77d717d8710d6b245145",
+      "bytes": 30613
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-adjudicated-cut-replay.json",
+      "sha256": "3d735aa1f861e6a973f452f9ea60dd467aa76c55eb2d402da4f08a66a63213b6",
+      "bytes": 10531
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/endplate-contact-areas.json",
+      "sha256": "2e6a7b4b63fd293edf1412594317ca11dc813d2585f5631744a3626a0f26afe2",
+      "bytes": 6800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/native-bilateral-foraminal-corridors.json",
+      "sha256": "af79ebc53832e3a4df648adf25a8d36d7e7914c96443c5f239e02f4082317543",
+      "bytes": 200046
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/signed-routes-and-occupied-contrast.json",
+      "sha256": "a3c926a72ea785334d62cb8628f993b5b865c337db6530f708535745100a2823",
+      "bytes": 13433
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selected-native/physical-crossing-classification.json",
+      "sha256": "29ad91f5ee89f4bffc2239062313fff717b98fa7d45a2dc5079233bb15e3acbf",
+      "bytes": 840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/selection.json",
+      "sha256": "33e0a20b986c7c8ce8f45f5fa0e9d5d017a4076a6ac594c6a265c0dc7e0aae93",
+      "bytes": 8829
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/source.vibe",
+      "sha256": "73a89ac96af62e3077703e69885ae44e3d64e419a2b081399bfb11e043275777",
+      "bytes": 6679
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/registered-sources/canal.10d",
+      "sha256": "937dfc53269c9b773fa5a4d6e18268b11bacee77d470486e93b47a4ddc66780b",
+      "bytes": 383168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/registered-sources/canal.sdfb",
+      "sha256": "5f6ecf6cbc29b58da7536ba35c622347d99d9aaba203305bf006295175945795",
+      "bytes": 283456
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/registered-sources/diag.10d",
+      "sha256": "408aa6b45a62b7331967202f48791674389a54d1d92524c484f1c6e835a5ab85",
+      "bytes": 2504384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/registered-sources/diag.sdfb",
+      "sha256": "e593618a6d304b3262e15ed8ef0a5a91cb6fe3fb36c9f68febd31bfc1b808b73",
+      "bytes": 245440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/registered-sources/enucleated.10d",
+      "sha256": "831959d28175a749eed9fc892d3cf7bd9f579d4bb2d96f19c36e3fdf556dd314",
+      "bytes": 2115968
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/registered-sources/enucleated.sdfb",
+      "sha256": "8cf88d6f29ade58db1bb6bde039d5534ecfc195e6d8fed8f7714a359281ee4bc",
+      "bytes": 2070208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/registered-sources/foramina.10d",
+      "sha256": "eb87520d8b26047e0000a437417eb5fc041243ddf20d5090a50d867821eb8d0b",
+      "bytes": 540416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/registered-sources/foramina.sdfb",
+      "sha256": "36945d18242150740f6b05d416e91ec6d7c856df2be21a9945a7cb1464def2ee",
+      "bytes": 299584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/registered-sources/intact-local.10d",
+      "sha256": "c84db071c413e2342ffd5159c2971f9315c32fc4ba5648ef650bc4d6a07c635a",
+      "bytes": 1852032
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/registered-sources/intact-local.sdfb",
+      "sha256": "365ae7d5ca3ef77cdaaa63d75d87b85b8413811cab13c31f4ac7803272ca7bca",
+      "bytes": 1840960
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/registered-sources/intact.10d",
+      "sha256": "432df326417b9c45efbf1948ef3e7736d0e7971bf6120a293e2cf953a0768f93",
+      "bytes": 4099904
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/registered-sources/intact.sdfb",
+      "sha256": "365ae7d5ca3ef77cdaaa63d75d87b85b8413811cab13c31f4ac7803272ca7bca",
+      "bytes": 1840960
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/registered-sources/sagittal-t6-t7-disc-demonstration.10d",
+      "sha256": "6cfe771f1e4c6f118e720c9fe6d8123a03851a1eb08012caa958b12b5cb00ce2",
+      "bytes": 56000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/registered-sources/witness.10d",
+      "sha256": "0095a25c3825f6762b8215e116ecb6a2aaa125934b44fd3d6fd892f8c04bfef2",
+      "bytes": 2257728
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/levels/t1.10d",
+      "sha256": "009282ac237b3638e581d6d42db813ecff4396210fa5d616e1a01a330ceaf853",
+      "bytes": 39232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/levels/t10.10d",
+      "sha256": "fe67369bd533bfa781805ca5200187bc3d78fe7b6035143ddc8f5bb9a31af131",
+      "bytes": 41664
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/levels/t11.10d",
+      "sha256": "0748cd5cc350cc3ff3b328d54ed4ee0b3ee02c3d9ac03e4380aeb9ea296bfd94",
+      "bytes": 40576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/levels/t12.10d",
+      "sha256": "a9505497528ae1ee9408bfd789ce8f58be749b4cfdb756e528c456e31687f301",
+      "bytes": 41664
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/levels/t2.10d",
+      "sha256": "88967f40300e84837cb91be5f6201c5c2c2a07cc68977758a4a0565026452c58",
+      "bytes": 38720
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/levels/t3.10d",
+      "sha256": "c2516628f4ba47b39f5d76d099130375e039098f0b26c1dbb31d914cb0cbc0fe",
+      "bytes": 40320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/levels/t4.10d",
+      "sha256": "f5f62c507e187fa3185e19002b893d7c0f3ee987f38d0d5d096d4b62ed5f598a",
+      "bytes": 40064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/levels/t5.10d",
+      "sha256": "8eca0978a507322fe0c24a954e7c7b5d62b762b28a4e2b268ec0c47a2109f6f7",
+      "bytes": 40320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/levels/t6.10d",
+      "sha256": "0a590ce5b721ac1f9539022d9478ca4aecbdddcb07347ac87745a86a57bb57f6",
+      "bytes": 40576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/levels/t7.10d",
+      "sha256": "a6abca03b065c628342b2d31c2a9d1fbb2161c484bf587e970e7faf620af0b87",
+      "bytes": 40576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/levels/t8.10d",
+      "sha256": "085afe0d7e24b5516884f2ab06e2033efdac1ea1ae88922fd29294eea1bc0893",
+      "bytes": 40576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/levels/t9.10d",
+      "sha256": "260dd9548439cbf1321149dd3881e888a7198120ff5cedbcf77aa9fe5590b652",
+      "bytes": 40576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/adjudicated-local-cuts.vibe",
+      "sha256": "ca5c448420743053eece7eeabc7f53cd3ca52f21536b1519684f1dd3f8eb0cb9",
+      "bytes": 1462
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/apposition.py",
+      "sha256": "273fb36bf5150fb1a3c2d3b4ec72df5c27ba2b1a19d9244f56458634b0b3480c",
+      "bytes": 2553
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/audit.py",
+      "sha256": "42b62ac4ab1df0a29b1ad35b519cd93eac68265497765e6f8cb317860642236c",
+      "bytes": 4695
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/author.py",
+      "sha256": "5e21f8e993f74163d4e269a78bd2e9eed68c5ecf138ca4d65b0cced6bb29ebbc",
+      "bytes": 10105
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/canal.vibe",
+      "sha256": "cb93a2070e78d4f4fec91882d9ec4480c883ed362373920afb6194b4c417edd2",
+      "bytes": 85898
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/classify.py",
+      "sha256": "08d36a9fda0abe5e11208ca33609c25eb2752768c51805a8a26574a8c72755c5",
+      "bytes": 3194
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/construct.py",
+      "sha256": "f7c59ab04418d716c617e1e7186dae8e1b14c8486b64bc272e4e3216d12f4d2c",
+      "bytes": 10571
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/corridors.py",
+      "sha256": "2c097307eac6d52ff8c50fdd7e0b2481700e5a564de9441e768827b8ddd8b259",
+      "bytes": 4808
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/cut_replay.py",
+      "sha256": "f519b10d07fc082ee6ea3c94810646940f9981daafdbb662cb13078f03777910",
+      "bytes": 6770
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/diag.vibe",
+      "sha256": "5bd02c1e73c739e217d02717d9e9a4f1227679e2863838e0ff1bf1bbacc9b60f",
+      "bytes": 1628667
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/enucleated.vibe",
+      "sha256": "138102ef12fca4d56f0ab89a2b8d22f04fcaed0c1eb80833e00923a43e9c3369",
+      "bytes": 38430
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/exact-cuts.vibe",
+      "sha256": "71e3df5c8f0b6977533f35a3922b9a7082c425621ffbad36b8dc51277e77505c",
+      "bytes": 882
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/exact_planar_union.py",
+      "sha256": "8bcf62109a2312921e4213d6f4c872b6bcb761a4f34853bb9948064b5c6b1930",
+      "bytes": 4735
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/foramina.vibe",
+      "sha256": "2a3a3f53d3a40bef1dd7d3fd357d9994e1cbe09119bb94b85059e1e58ee9a0b9",
+      "bytes": 214700
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/foraminal_proof.py",
+      "sha256": "cca5b6ff7002b167bb1bd5b26c1bc2a669c8286f844d0b447b5961041c93a581",
+      "bytes": 3776
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/intact-local.vibe",
+      "sha256": "084a2bcbed9cce82a14c4cb790c789e445f29075eddc08fc52bab7310646533e",
+      "bytes": 17110
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/intact.vibe",
+      "sha256": "50217eacff5488ede4b09c41639bfb96a9118c0a415c27116c13af60438e817e",
+      "bytes": 1620456
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/primary.vibe",
+      "sha256": "0ff755609889af9874affbc52a67d46a913d4d92b761d0a64dce02a69aa1af40",
+      "bytes": 1652449
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/release.py",
+      "sha256": "d23e4fc1cb0360d84ebc723cf54d911eca720774655ef24b5cc08a10a3c7efbd",
+      "bytes": 18687
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/semantics.py",
+      "sha256": "22f0b6e9f2a55a1c3090a6eddcbfa8cc214640f15c250ad6fe30554d600367f1",
+      "bytes": 9924
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/signed_routes.py",
+      "sha256": "51863a9e46731c92c20b3c56ffc3727ac73dec733a9a425c1a906b22c7eae0d4",
+      "bytes": 3178
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/authoring/witness.vibe",
+      "sha256": "24bf53b5d91fd078b20640e4085dba99f06148f8024797a6cc03482fa933fe76",
+      "bytes": 1623490
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/preview/front-view-assumed.png",
+      "sha256": "a3436811c9c120a2668609458cdc67bcd244d32a6767c9ad525cc7a0f491fef9",
+      "bytes": 299135
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/preview/review-receipt.json",
+      "sha256": "08dbc63a66c555400932497f2f5cc05a56fc5aa2e438f82d0a0f51935ec31ea3",
+      "bytes": 3874
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/preview/side-view-assumed.png",
+      "sha256": "9a04cf98c399e47f2d5b8b064809189e26e4b5c486dd67e3ef774347373392a6",
+      "bytes": 375647
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/preview/three-quarter-view-assumed.png",
+      "sha256": "2bc1cd49f08ffc08ae1b86ee988ca5babb9d6deda9e40edd30954071729b8eba",
+      "bytes": 353500
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/focused-disc-preview/front-view-assumed.png",
+      "sha256": "8483fe9cb9fbffaeee0d28dba7d5247cbe7cc1228a21a366f9c4badabbdd81cd",
+      "bytes": 88788
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/focused-disc-preview/review-receipt.json",
+      "sha256": "fa955a72d1a18e0b0439157345783231ca6b82f348be4585f88c023be6082127",
+      "bytes": 3775
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/focused-disc-preview/side-view-assumed.png",
+      "sha256": "9760ca082fa8516278a3ba9c774b9038de6a4b12de12434fd6905f5e49a5be2d",
+      "bytes": 90523
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/focused-disc-preview/three-quarter-view-assumed.png",
+      "sha256": "6b9992a1064ca2040a0da4640c34037f5fc63d5013e5b5626bc4e49619691650",
+      "bytes": 90581
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/authorship.n3",
+      "sha256": "6d112b66f5e9224afdca5f9e4ecb185b8369e71d9d492af55b5d171daeba8344",
+      "bytes": 891
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/bilateral-foraminal-capsular-contact.json",
+      "sha256": "d607f6fd803df28b5e43381d2a684f3cfec7b33895820b694cbef2293940a933",
+      "bytes": 95307
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/disc-calibration.json",
+      "sha256": "d327595191d5723f72039f2da412a60733c652f14157e853c20a1419e51dce69",
+      "bytes": 11549
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/donor-metrology.json",
+      "sha256": "096b1fc92ce522ea72aaa54b3de032abc9230bc46df12d738fa9a4eae935cb81",
+      "bytes": 27219
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/element.n3",
+      "sha256": "bb2e50c4659077e09f050780b1ccea5e8166be82b05d5c06ad9f0cd9b309bc50",
+      "bytes": 156944
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/element.shacl.ttl",
+      "sha256": "608f65937745201043a0db4c6294fe1dc64ace34876fe15dd3d82b3322f0ba81",
+      "bytes": 765
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/element.shex",
+      "sha256": "1602972be522869cdfb6126dd85497fd1a84722a47c0367d3b8f3737037ca3ce",
+      "bytes": 541
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/endplate-contact-areas.json",
+      "sha256": "2e6a7b4b63fd293edf1412594317ca11dc813d2585f5631744a3626a0f26afe2",
+      "bytes": 6800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/exact-foraminal-union-contours.json",
+      "sha256": "b4b8f501eb7a76ca7137c3083f58d9e3284f263b9f65447a9f810a97c797ff51",
+      "bytes": 100259
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/manifest.q42.yaml",
+      "sha256": "b1deaac00841fa9a9d866b621ba68a0b98bcc04a519750897aa0c10680e557e5",
+      "bytes": 1057
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/native-adjudicated-cut-replay.json",
+      "sha256": "3d735aa1f861e6a973f452f9ea60dd467aa76c55eb2d402da4f08a66a63213b6",
+      "bytes": 10531
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/native-bilateral-foraminal-corridors.json",
+      "sha256": "af79ebc53832e3a4df648adf25a8d36d7e7914c96443c5f239e02f4082317543",
+      "bytes": 200046
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/native-disc-and-endplate-audit.json",
+      "sha256": "5dfa3a21506b212626b1e90c08bb264310bbabe5ca8f77d717d8710d6b245145",
+      "bytes": 30613
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/native-geometry-readback.json",
+      "sha256": "0668c4629325db0859d4ccaa6e86f1a8107a7b03ddadbd57ee5d30c86acfef43",
+      "bytes": 23633
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/occupied-nucleus-cutaway-receipt.json",
+      "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d",
+      "bytes": 3396
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/partonomy-rules.n3",
+      "sha256": "42f263a15ffb218af9945e06a5d8f01b5cc559cfebfd44f71b23d7181c69d4e4",
+      "bytes": 317
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/physical-crossing-classification.json",
+      "sha256": "29ad91f5ee89f4bffc2239062313fff717b98fa7d45a2dc5079233bb15e3acbf",
+      "bytes": 840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/right-transverse-refinement.json",
+      "sha256": "c2c4553ee49141d969e2a6fb30945e45e7ad37dd7fe67a2560f09f1ddda03e5e",
+      "bytes": 4982
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/semantic-readback.json",
+      "sha256": "bfbc1ecbde80bbe0b19aa17988ea89e9f01f7f974060491eb31fec2d91e969cf",
+      "bytes": 72263
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/signed-routes-and-occupied-contrast.json",
+      "sha256": "a3c926a72ea785334d62cb8628f993b5b865c337db6530f708535745100a2823",
+      "bytes": 13433
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/species.md",
+      "sha256": "01e67fa02db1367800857a8c2ee868482cff448e8ca07ce9082ae876a38203f4",
+      "bytes": 217
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/semantics/t6-t7-capsular-calibration.json",
+      "sha256": "60c30587377250e538a1f3233397c534f441363004f4da1915ce4f263630b010",
+      "bytes": 2001
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/sections/axial-t6-native-vertebral-canal.json",
+      "sha256": "3475bf02250745d8911e19dae3b018040d24437763773637026d8418a1be4964",
+      "bytes": 1395
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/sections/left-t6-t7-foramen-same-frame-lateral-window.json",
+      "sha256": "67db5f478c4425ca2ba08ff3c2dd00984e93d0c216db94a07df58b61de24f492",
+      "bytes": 1421
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/sections/right-t6-t7-foramen-same-frame-lateral-window.json",
+      "sha256": "29609c1c5120fe207a2835ba632cfe7e510182581e1a3150cfdb05305ca64900",
+      "bytes": 1423
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/sections/t6-t7-enucleated-disc-same-frame-sagittal-interface.json",
+      "sha256": "5257f51cd9045bdd1594bf5a77c0e10872b8cb6a2d254188d7315b42dd2e031c",
+      "bytes": 1411
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/sections/t6-t7-intact-nucleus-same-frame-sagittal-tissue.json",
+      "sha256": "eaa16bdaf3d6ce6991c141faa9dc824a614f4ea67c4dfa20920635d61b79b248",
+      "bytes": 1044
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/diagnostics/axial-t6-vertebral-foramen-and-demifacets.json",
+      "sha256": "e3e6d23a617cb23271fe65ceeea45433545abe3e6a656055013f0e623e32bb60",
+      "bytes": 1372
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/diagnostics/coronal-t1-t12-pedicles-and-costovertebral-facets.json",
+      "sha256": "31a95630e195a326c7487fbf02cef7b40c017170c748ab7bf146e9e919eda0b3",
+      "bytes": 1037
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/ax-thoracic-t1-t12-complete-r4/canonical-qualified-calibration/export/diagnostics/midsagittal-t1-t12-vertebrae-and-discs.json",
+      "sha256": "3b2eeda18389b48eb611b583cd0c69ac42a3b05b9be844decf49e3c89f55514b",
+      "bytes": 1365
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+# Copyright (c) 2026 Timothy Charles Holborn
+# CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/
+"""Native occupied composites, component-preserving transverse and dissection field sources."""
+from concurrent.futures import ThreadPoolExecutor
+from math import tau,dist
+import json,sys
+import author as a
+
+FOCUS=6
+AXIAL_PLANE=[0,1,0,-.00016]
+CORONAL_PLANE=[0,0,1,-.0024]
+EXACT={
+ "midsagittal-t1-t12-vertebrae-and-discs":[1,0,0,0],
+ "coronal-t1-t12-pedicles-and-costovertebral-facets":CORONAL_PLANE,
+ "axial-t6-vertebral-foramen-and-demifacets":AXIAL_PLANE}
+
+def disc_calibration():return a.read(a.ROOT/"disc-calibration.json")["discs"]
+
+def properties():
+    d=disc_calibration()[FOCUS-1]
+    return {
+      "axial-t6-native-vertebral-canal":("canal",AXIAL_PLANE),
+      "left-t6-t7-foramen-same-frame-lateral-window":("foramina",foramen_planes()["left"]),
+      "right-t6-t7-foramen-same-frame-lateral-window":("foramina",foramen_planes()["right"]),
+      "t6-t7-intact-nucleus-same-frame-sagittal-tissue":("intact",[1,0,0,-(d["x"]+.00011)]),
+      "t6-t7-enucleated-disc-same-frame-sagittal-interface":("enucleated",[1,0,0,-(d["x"]+.00011)])}
+
+def capsule_calibration():
+    return a.read(a.ROOT/"t6-t7-capsular-calibration.json")["cases"]
+
+def foramen_planes():
+    return {"left":[.9845684333757608,0,.175,-.00904442415408887],
+            "right":[-.9845684333757608,0,.175,-.008310505045911132]}
+
+def cap_rings(d):
+    from math import cos,sin
+    x,z=d["centreXZMetres"]
+    forms=[(0,.92),(.10,1),(.30,.98),(.50,.96),(.70,.98),(.90,1),(1,.92)]
+    return [[(x+d["rx"]*rx*cos(tau*i/36),
+              d["yLower"]+(d["yUpper"]-d["yLower"])*y,
+              z+d["rz"]*rx*sin(tau*i/36)) for i in range(36)] for y,rx in forms]
+
+def contact_pads(discs):
+    pads={}
+    for d in discs:
+        level=d["level"]
+        pads.setdefault(level,[]).append((d["x"],d["z"],d["yUpper"],0.0,d["rX"],d["rZ"],.006 if level in (1,2,8) else .0032))
+        pads.setdefault(level+1,[]).append((d["x"],d["z"],d["yLower"],1.0,d["rX"],d["rZ"],.006 if level in (1,2,8) else .0032))
+    for case in capsule_calibration():
+        x,z=case["centreXZMetres"]
+        pads[6].append((x,z,case["yUpper"],0.0,case["rx"],case["rz"],.0032))
+        pads[7].append((x,z,case["yLower"],1.0,case["rx"],case["rz"],.0032))
+    return pads
+
+def rings(d,core):
+    spacing=d["yUpper"]-d["yLower"]
+    # The annular meridian uses planar load surfaces. The central gel is contained by
+    # radial annulus and a shallow axial cap at each cartilaginous endplate.
+    if core:
+        profile=[(.10,.84),(.17,.95),(.28,1),(.50,1),(.72,1),(.83,.95),(.90,.84)]
+        factor=.52
+    else:
+        profile=[(0,.88),(.03,.95),(.12,1),(.26,1.024),(.50,1.031),(.74,1.024),(.88,1),(.97,.95),(1,.88)]
+        factor=1.
+    n=54
+    return [[(x,d["yLower"]+spacing*u,z) for x,z in (a.footprint(d["x"],d["z"],d["rX"],d["rZ"],tau*k/n,s*factor) for k in range(n))]
+            for u,s in profile]
+
+def sample(rows,name,mesh,entity,wall,lumen,res,pad,refinement=None,base=None):
+    args=f'mesh:{mesh},'+(f'base_10d:{base},' if base else f'entity_iri:"{entity}",')
+    args+=f'wall_iri:"{wall}",lumen_iri:"{lumen}",resolution:{res},padding:{pad},narrow_band_voxels:4.0'
+    if refinement:args+=",refinement_bounds:"+json.dumps(refinement,separators=(",",":"))
+    rows.append(a.invoke(name,"manifold.seal_sdf_brick_10d","{"+args+"}"))
+
+def make_rig(rows):
+    rig=[(a.IRI,None,0)]
+    for i,xyz in enumerate(a.STATIONS):
+        size=dist(a.STATIONS[i-1],xyz) if i else 0.
+        rig.append((a.IRI+"#t"+str(i+1),i,size))
+    for i in range(1,12):
+        rig.append((a.IRI+f"#t{i}-t{i+1}-occupied-disc",i,0))
+    for cavity in (a.CANAL,a.NUCLEUS,a.FORAMEN):rig.append((cavity,6,0))
+    for i in range(1,12):
+        for side in ("left","right"):rig.append((a.IRI+f"#{side}-t{i}-t{i+1}-foraminal-route",i,0))
+    for i in range(1,12):
+        rig.append((a.IRI+f"#disc-{i}-nucleus",12+i,0))
+        rig.append((a.IRI+f"#disc-{i}-cartilaginous-endplate-and-annulus",12+i,0))
+    args=[]
+    for n,(iri,parent,length) in enumerate(rig):
+        args.append('{iri:"'+iri+'"'+(',parent:'+str(parent) if parent is not None else '')+
+         f',bone_length_m:{length:.9f},swing_twist_rad:'+("[0.023,0.019,-0.016,0.016]" if 0<n<=12 else "[0,0,0,0]")+
+         ',epistemic_tier:6,observation_method:0,confidence_q8:150}')
+    if rows is not None:rows.append(a.invoke("rigged","kinetics.compile_skl2_rig","{source:sealed.asset,joints:["+",".join(args)+"]}"))
+    return rig
+
+def geometry(role):
+    disks=disc_calibration()
+    calibrated=contact_pads(disks)
+    levels=range(1,13) if role in ("primary","diag","intact","witness") else ((6,) if role=="canal" else (6,7) if role=="foramina" else ())
+    rows=a.HEADER+a.cortical_rows(levels,calibrated)
+    cortical=[(f"t{i}","osseous") for i in levels]
+    components=list(cortical)
+    external=list(cortical)
+    manifest={}
+    # Updated plate-alignment geometry is generated by the same permitted W63 loft recipe.
+    for i in levels:
+        ring_line=next(l for l in rows if l.startswith(f"let t{i}_open"))
+        ring_bytes=a.sha256(ring_line.encode("utf-8")).hexdigest()
+        rr=json.JSONDecoder().raw_decode(ring_line.split("{sections:",1)[1])[0]
+        manifest[f"t{i}"]={"faceCount":2*(len(rr)-1)*len(rr[0]),"nativeProfileSHA":ring_bytes}
+    show_all=role in ("primary","diag","intact","witness")
+    selected=disks if show_all else [disks[FOCUS-1]] if role in ("foramina","enucleated","disc-section") else []
+    for d in selected:
+        i=d["level"]
+        exterior=f"disc_{i}_cartilaginous_endplate_and_annulus"
+        mr=f"disc_{i}_annulus_inner_boundary"
+        core=f"disc_{i}_nucleus"
+        outer,a_core=rings(d,False),rings(d,True)
+        rows.append(a.loft(exterior,outer,True))
+        components.append((exterior,"disc"));external.append((exterior,"disc"))
+        manifest[exterior]={"faceCount":len(outer)*len(outer[0])*2,"calibration":d}
+        if show_all or role in ("enucleated","disc-section"):
+            rows.append(a.loft(mr,a_core,True,True))
+            components.append((mr,"disc"))
+            manifest[mr]={"faceCount":len(a_core)*len(a_core[0])*2,"calibration":d}
+            if role!="enucleated":
+                rows.append(a.loft(core,a_core,True))
+                components.append((core,"nucleus"))
+                manifest[core]={"faceCount":len(a_core)*len(a_core[0])*2,"calibration":d}
+    if role in ("primary","diag","intact","witness","foramina"):
+        for boundary in capsule_calibration():
+            key=f"capsule_{boundary['side']}"
+            r=cap_rings(boundary)
+            rows.append(a.loft(key,r,True))
+            components.append((key,"disc"));external.append((key,"disc"))
+            manifest[key]={"faceCount":len(r)*len(r[0])*2,"calibration":boundary}
+    rows.append(a.assemble("specimen",components))
+    entries={}
+    if role in ("witness","disc-section"):
+        rows.append(a.invoke("physical","manifold.compile_10d",'{mesh:specimen.mesh,entity_iri:"'+a.IRI+"#"+role+'"}'))
+        entries[role+".10d"]="physical"
+        if role=="witness":
+            for i in range(1,13):
+                rows.append(a.invoke(f"witness_t{i}","manifold.compile_10d",'{mesh:t'+str(i)+',entity_iri:"'+a.IRI+'#t'+str(i)+'"}'))
+                entries[f"t{i}.10d"]=f"witness_t{i}"
+    else:
+        target={"primary":a.NEUTRAL,"diag":a.NEUTRAL,"canal":a.CANAL,"foramina":a.FORAMEN,"intact":a.NEUTRAL,"enucleated":a.NUCLEUS}[role]
+        wall=a.FILL if role=="intact" else a.CORTEX
+        res=56 if role=="primary" else 48
+        pad=.0036 if role in ("primary","diag","foramina","canal") else .00125
+        field_mesh="specimen.mesh"
+        base=None
+        if role in ("primary","diag"):
+            rows.append(a.assemble("occupied_union",external))
+            field_mesh="occupied_union.mesh"
+            base="shape"
+        if role=="intact":
+            field_mesh=f"disc_{FOCUS}_nucleus"
+            base="shape"
+        if base:
+            rows.append(a.invoke("shape","manifold.compile_10d",'{mesh:specimen.mesh,entity_iri:"'+
+                                 (a.IRI if role=="primary" else a.IRI+"#registered-"+role)+'"}'))
+        refinement=None
+        if role=="canal":
+            ox,oy,oz=a.STATIONS[FOCUS-1]
+            refinement=[[ox-.013,oy-.007,oz-.012],[ox+.013,oy+.007,oz+.012]]
+        if role=="foramina":
+            refinement=[[-.017,-.018,-.012],[.017,-.006,.011]]
+        if role in ("intact","enucleated"):
+            d=disks[FOCUS-1]
+            ox,oy,oz=d["centreM"]
+            refinement=[[ox-.011,d["yLower"]-.001,oz-.010],[ox+.011,d["yUpper"]+.001,oz+.010]]
+        sample(rows,"sealed",field_mesh,a.IRI+"#registered-"+role,wall,target,res,pad,refinement,base)
+        if role=="primary":
+            make_rig(rows)
+            entries={a.LEAF:"rigged.container_10d",a.FIELD:"sealed.field"}
+        else:entries={role+".10d":"sealed.asset",role+".sdfb":"sealed.field"}
+    folder=a.R/role
+    folder.mkdir(parents=True,exist_ok=True)
+    a.write(folder/"native-face-index.json",a.license(role=role,levels=list(levels),components=manifest,
+         materialRepresentation="Annulus and nucleus are separate closed tissue material regions sharing an exact opposite-facing physical interface. Full occupied signs use their union exterior to avoid double-counting shared interfaces."))
+    return a.A["run_native_source"](folder,a.A["file_bank"](rows,entries))
+
+def cut():
+    rows=a.HEADER.copy()
+    entries={}
+    inputs=[(role,"10d",a.R/role/"export"/(role+".10d")) for role in ("diag","canal","foramina","intact","enucleated")]
+    names=[*properties().items(),*((key,("diag",p)) for key,p in EXACT.items())]
+    for i,(name,(role,plane)) in enumerate(names):
+        var=f"cut_{i}"
+        a.A["cut"](rows,var,json.dumps(role),plane)
+        entries[("sections/" if name not in EXACT else "diagnostics/")+name+".json"]=var+".descriptor"
+    return a.A["run_native_source"](a.R/"cuts",a.A["file_bank"](rows,entries),inputs)
+
+if __name__=="__main__":
+    if sys.argv[1:]==["cuts"]:print(cut(),flush=True)
+    else:
+        works=sys.argv[1:] or ["witness","intact","enucleated","canal","foramina"]
+        with ThreadPoolExecutor(min(4,len(works))) as pool:
+            for result in pool.map(geometry,works):print(result,flush=True)

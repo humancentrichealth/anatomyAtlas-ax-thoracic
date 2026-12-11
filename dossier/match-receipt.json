@@ -1,0 +1,2024 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4",
+  "handoff_bytes": 78608,
+  "handoff_sha256": "bef0666e2e6ab97e1e653451b472cd47c78a2dcf270b385236ffde36ccab25e2",
+  "checked_at": "2026-11-30T04:25:17.646180+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave63\\thoracic-t1-t12-cortical-r3\\geometry-probe-j\\donor-metrology.json",
+      "bytes": 27219,
+      "sha256": "096b1fc92ce522ea72aaa54b3de032abc9230bc46df12d738fa9a4eae935cb81",
+      "claimed": "096b1fc92ce522ea72aaa54b3de032abc9230bc46df12d738fa9a4eae935cb81"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.10d",
+      "bytes": 2663680,
+      "sha256": "f57af398fc6d88ffe0bc24154b1bf57e6b21f63de22e7ffc57e8d2e90c603678",
+      "claimed": "f57af398fc6d88ffe0bc24154b1bf57e6b21f63de22e7ffc57e8d2e90c603678"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.sdfb",
+      "bytes": 374464,
+      "sha256": "0711f5164dd65d9b877ff6ac533c590dc6eb893848c142a2bae233cbc925a8e7",
+      "claimed": "0711f5164dd65d9b877ff6ac533c590dc6eb893848c142a2bae233cbc925a8e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.hmc",
+      "bytes": 66555512,
+      "sha256": "35cda568d9537d48b85c27959dab30ee2c8d7a36dccae6d6014e2aaef4731baa",
+      "claimed": "35cda568d9537d48b85c27959dab30ee2c8d7a36dccae6d6014e2aaef4731baa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\element.q42",
+      "bytes": 20218,
+      "sha256": "55148fe79d61cacc7a276a9c89b660cbbc0ce1d103faee592eaf57d0b5b6d841",
+      "claimed": "55148fe79d61cacc7a276a9c89b660cbbc0ce1d103faee592eaf57d0b5b6d841"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.q42",
+      "bytes": 20218,
+      "sha256": "71fa379503d9dccae0e73960062c6fa66d5ac4220754df1a434b9d157d9faba4",
+      "claimed": "71fa379503d9dccae0e73960062c6fa66d5ac4220754df1a434b9d157d9faba4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\preview\\front-view-assumed.png",
+      "bytes": 299135,
+      "sha256": "a3436811c9c120a2668609458cdc67bcd244d32a6767c9ad525cc7a0f491fef9",
+      "claimed": "a3436811c9c120a2668609458cdc67bcd244d32a6767c9ad525cc7a0f491fef9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\preview\\side-view-assumed.png",
+      "bytes": 375647,
+      "sha256": "9a04cf98c399e47f2d5b8b064809189e26e4b5c486dd67e3ef774347373392a6",
+      "claimed": "9a04cf98c399e47f2d5b8b064809189e26e4b5c486dd67e3ef774347373392a6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\preview\\three-quarter-view-assumed.png",
+      "bytes": 353500,
+      "sha256": "2bc1cd49f08ffc08ae1b86ee988ca5babb9d6deda9e40edd30954071729b8eba",
+      "claimed": "2bc1cd49f08ffc08ae1b86ee988ca5babb9d6deda9e40edd30954071729b8eba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.hmc",
+      "bytes": 66555512,
+      "sha256": "35cda568d9537d48b85c27959dab30ee2c8d7a36dccae6d6014e2aaef4731baa",
+      "claimed": "35cda568d9537d48b85c27959dab30ee2c8d7a36dccae6d6014e2aaef4731baa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\native-geometry-readback.json",
+      "bytes": 23633,
+      "sha256": "0668c4629325db0859d4ccaa6e86f1a8107a7b03ddadbd57ee5d30c86acfef43",
+      "claimed": "0668c4629325db0859d4ccaa6e86f1a8107a7b03ddadbd57ee5d30c86acfef43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\native-model-validation.json",
+      "bytes": 7771,
+      "sha256": "f09e659f3ef6b8ea3206b4df887fd445a75a69807874686ac455e30ffee01438",
+      "claimed": "f09e659f3ef6b8ea3206b4df887fd445a75a69807874686ac455e30ffee01438"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\native-output-verification.log",
+      "bytes": 10094,
+      "sha256": "10d4b74d746b35664d43eb851005e645f1594b5406088ffed3610de29fd27821",
+      "claimed": "10d4b74d746b35664d43eb851005e645f1594b5406088ffed3610de29fd27821"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\semantic-readback.json",
+      "bytes": 72263,
+      "sha256": "bfbc1ecbde80bbe0b19aa17988ea89e9f01f7f974060491eb31fec2d91e969cf",
+      "claimed": "bfbc1ecbde80bbe0b19aa17988ea89e9f01f7f974060491eb31fec2d91e969cf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\occupied-nucleus-cutaway-receipt.json",
+      "bytes": 3396,
+      "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d",
+      "claimed": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\native-strict.log",
+      "bytes": 498,
+      "sha256": "1a51349f443525611dd2ea7651f5678eba3a2898caa9747a4cfca9add9f737d7",
+      "claimed": "1a51349f443525611dd2ea7651f5678eba3a2898caa9747a4cfca9add9f737d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\bilateral-foraminal-capsular-contact.json",
+      "bytes": 95307,
+      "sha256": "d607f6fd803df28b5e43381d2a684f3cfec7b33895820b694cbef2293940a933",
+      "claimed": "d607f6fd803df28b5e43381d2a684f3cfec7b33895820b694cbef2293940a933"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\right-transverse-refinement.json",
+      "bytes": 4982,
+      "sha256": "c2c4553ee49141d969e2a6fb30945e45e7ad37dd7fe67a2560f09f1ddda03e5e",
+      "claimed": "c2c4553ee49141d969e2a6fb30945e45e7ad37dd7fe67a2560f09f1ddda03e5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\exact-foraminal-union-contours.json",
+      "bytes": 100259,
+      "sha256": "b4b8f501eb7a76ca7137c3083f58d9e3284f263b9f65447a9f810a97c797ff51",
+      "claimed": "b4b8f501eb7a76ca7137c3083f58d9e3284f263b9f65447a9f810a97c797ff51"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\native-disc-and-endplate-audit.json",
+      "bytes": 30613,
+      "sha256": "5dfa3a21506b212626b1e90c08bb264310bbabe5ca8f77d717d8710d6b245145",
+      "claimed": "5dfa3a21506b212626b1e90c08bb264310bbabe5ca8f77d717d8710d6b245145"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\native-adjudicated-cut-replay.json",
+      "bytes": 10531,
+      "sha256": "3d735aa1f861e6a973f452f9ea60dd467aa76c55eb2d402da4f08a66a63213b6",
+      "claimed": "3d735aa1f861e6a973f452f9ea60dd467aa76c55eb2d402da4f08a66a63213b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\endplate-contact-areas.json",
+      "bytes": 6800,
+      "sha256": "2e6a7b4b63fd293edf1412594317ca11dc813d2585f5631744a3626a0f26afe2",
+      "claimed": "2e6a7b4b63fd293edf1412594317ca11dc813d2585f5631744a3626a0f26afe2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\native-bilateral-foraminal-corridors.json",
+      "bytes": 200046,
+      "sha256": "af79ebc53832e3a4df648adf25a8d36d7e7914c96443c5f239e02f4082317543",
+      "claimed": "af79ebc53832e3a4df648adf25a8d36d7e7914c96443c5f239e02f4082317543"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\signed-routes-and-occupied-contrast.json",
+      "bytes": 13433,
+      "sha256": "a3c926a72ea785334d62cb8628f993b5b865c337db6530f708535745100a2823",
+      "claimed": "a3c926a72ea785334d62cb8628f993b5b865c337db6530f708535745100a2823"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\physical-crossing-classification.json",
+      "bytes": 840,
+      "sha256": "29ad91f5ee89f4bffc2239062313fff717b98fa7d45a2dc5079233bb15e3acbf",
+      "claimed": "29ad91f5ee89f4bffc2239062313fff717b98fa7d45a2dc5079233bb15e3acbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selection.json",
+      "bytes": 8829,
+      "sha256": "33e0a20b986c7c8ce8f45f5fa0e9d5d017a4076a6ac594c6a265c0dc7e0aae93",
+      "claimed": "33e0a20b986c7c8ce8f45f5fa0e9d5d017a4076a6ac594c6a265c0dc7e0aae93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\source.vibe",
+      "bytes": 6679,
+      "sha256": "73a89ac96af62e3077703e69885ae44e3d64e419a2b081399bfb11e043275777",
+      "claimed": "73a89ac96af62e3077703e69885ae44e3d64e419a2b081399bfb11e043275777"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\registered-sources\\canal.10d",
+      "bytes": 383168,
+      "sha256": "937dfc53269c9b773fa5a4d6e18268b11bacee77d470486e93b47a4ddc66780b",
+      "claimed": "937dfc53269c9b773fa5a4d6e18268b11bacee77d470486e93b47a4ddc66780b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\registered-sources\\canal.sdfb",
+      "bytes": 283456,
+      "sha256": "5f6ecf6cbc29b58da7536ba35c622347d99d9aaba203305bf006295175945795",
+      "claimed": "5f6ecf6cbc29b58da7536ba35c622347d99d9aaba203305bf006295175945795"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\registered-sources\\diag.10d",
+      "bytes": 2504384,
+      "sha256": "408aa6b45a62b7331967202f48791674389a54d1d92524c484f1c6e835a5ab85",
+      "claimed": "408aa6b45a62b7331967202f48791674389a54d1d92524c484f1c6e835a5ab85"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\registered-sources\\diag.sdfb",
+      "bytes": 245440,
+      "sha256": "e593618a6d304b3262e15ed8ef0a5a91cb6fe3fb36c9f68febd31bfc1b808b73",
+      "claimed": "e593618a6d304b3262e15ed8ef0a5a91cb6fe3fb36c9f68febd31bfc1b808b73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\registered-sources\\enucleated.10d",
+      "bytes": 2115968,
+      "sha256": "831959d28175a749eed9fc892d3cf7bd9f579d4bb2d96f19c36e3fdf556dd314",
+      "claimed": "831959d28175a749eed9fc892d3cf7bd9f579d4bb2d96f19c36e3fdf556dd314"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\registered-sources\\enucleated.sdfb",
+      "bytes": 2070208,
+      "sha256": "8cf88d6f29ade58db1bb6bde039d5534ecfc195e6d8fed8f7714a359281ee4bc",
+      "claimed": "8cf88d6f29ade58db1bb6bde039d5534ecfc195e6d8fed8f7714a359281ee4bc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\registered-sources\\foramina.10d",
+      "bytes": 540416,
+      "sha256": "eb87520d8b26047e0000a437417eb5fc041243ddf20d5090a50d867821eb8d0b",
+      "claimed": "eb87520d8b26047e0000a437417eb5fc041243ddf20d5090a50d867821eb8d0b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\registered-sources\\foramina.sdfb",
+      "bytes": 299584,
+      "sha256": "36945d18242150740f6b05d416e91ec6d7c856df2be21a9945a7cb1464def2ee",
+      "claimed": "36945d18242150740f6b05d416e91ec6d7c856df2be21a9945a7cb1464def2ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\registered-sources\\intact-local.10d",
+      "bytes": 1852032,
+      "sha256": "c84db071c413e2342ffd5159c2971f9315c32fc4ba5648ef650bc4d6a07c635a",
+      "claimed": "c84db071c413e2342ffd5159c2971f9315c32fc4ba5648ef650bc4d6a07c635a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\registered-sources\\intact-local.sdfb",
+      "bytes": 1840960,
+      "sha256": "365ae7d5ca3ef77cdaaa63d75d87b85b8413811cab13c31f4ac7803272ca7bca",
+      "claimed": "365ae7d5ca3ef77cdaaa63d75d87b85b8413811cab13c31f4ac7803272ca7bca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\registered-sources\\intact.10d",
+      "bytes": 4099904,
+      "sha256": "432df326417b9c45efbf1948ef3e7736d0e7971bf6120a293e2cf953a0768f93",
+      "claimed": "432df326417b9c45efbf1948ef3e7736d0e7971bf6120a293e2cf953a0768f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\registered-sources\\intact.sdfb",
+      "bytes": 1840960,
+      "sha256": "365ae7d5ca3ef77cdaaa63d75d87b85b8413811cab13c31f4ac7803272ca7bca",
+      "claimed": "365ae7d5ca3ef77cdaaa63d75d87b85b8413811cab13c31f4ac7803272ca7bca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\registered-sources\\sagittal-t6-t7-disc-demonstration.10d",
+      "bytes": 56000,
+      "sha256": "6cfe771f1e4c6f118e720c9fe6d8123a03851a1eb08012caa958b12b5cb00ce2",
+      "claimed": "6cfe771f1e4c6f118e720c9fe6d8123a03851a1eb08012caa958b12b5cb00ce2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\registered-sources\\witness.10d",
+      "bytes": 2257728,
+      "sha256": "0095a25c3825f6762b8215e116ecb6a2aaa125934b44fd3d6fd892f8c04bfef2",
+      "claimed": "0095a25c3825f6762b8215e116ecb6a2aaa125934b44fd3d6fd892f8c04bfef2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\levels\\t1.10d",
+      "bytes": 39232,
+      "sha256": "009282ac237b3638e581d6d42db813ecff4396210fa5d616e1a01a330ceaf853",
+      "claimed": "009282ac237b3638e581d6d42db813ecff4396210fa5d616e1a01a330ceaf853"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\levels\\t10.10d",
+      "bytes": 41664,
+      "sha256": "fe67369bd533bfa781805ca5200187bc3d78fe7b6035143ddc8f5bb9a31af131",
+      "claimed": "fe67369bd533bfa781805ca5200187bc3d78fe7b6035143ddc8f5bb9a31af131"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\levels\\t11.10d",
+      "bytes": 40576,
+      "sha256": "0748cd5cc350cc3ff3b328d54ed4ee0b3ee02c3d9ac03e4380aeb9ea296bfd94",
+      "claimed": "0748cd5cc350cc3ff3b328d54ed4ee0b3ee02c3d9ac03e4380aeb9ea296bfd94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\levels\\t12.10d",
+      "bytes": 41664,
+      "sha256": "a9505497528ae1ee9408bfd789ce8f58be749b4cfdb756e528c456e31687f301",
+      "claimed": "a9505497528ae1ee9408bfd789ce8f58be749b4cfdb756e528c456e31687f301"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\levels\\t2.10d",
+      "bytes": 38720,
+      "sha256": "88967f40300e84837cb91be5f6201c5c2c2a07cc68977758a4a0565026452c58",
+      "claimed": "88967f40300e84837cb91be5f6201c5c2c2a07cc68977758a4a0565026452c58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\levels\\t3.10d",
+      "bytes": 40320,
+      "sha256": "c2516628f4ba47b39f5d76d099130375e039098f0b26c1dbb31d914cb0cbc0fe",
+      "claimed": "c2516628f4ba47b39f5d76d099130375e039098f0b26c1dbb31d914cb0cbc0fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\levels\\t4.10d",
+      "bytes": 40064,
+      "sha256": "f5f62c507e187fa3185e19002b893d7c0f3ee987f38d0d5d096d4b62ed5f598a",
+      "claimed": "f5f62c507e187fa3185e19002b893d7c0f3ee987f38d0d5d096d4b62ed5f598a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\levels\\t5.10d",
+      "bytes": 40320,
+      "sha256": "8eca0978a507322fe0c24a954e7c7b5d62b762b28a4e2b268ec0c47a2109f6f7",
+      "claimed": "8eca0978a507322fe0c24a954e7c7b5d62b762b28a4e2b268ec0c47a2109f6f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\levels\\t6.10d",
+      "bytes": 40576,
+      "sha256": "0a590ce5b721ac1f9539022d9478ca4aecbdddcb07347ac87745a86a57bb57f6",
+      "claimed": "0a590ce5b721ac1f9539022d9478ca4aecbdddcb07347ac87745a86a57bb57f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\levels\\t7.10d",
+      "bytes": 40576,
+      "sha256": "a6abca03b065c628342b2d31c2a9d1fbb2161c484bf587e970e7faf620af0b87",
+      "claimed": "a6abca03b065c628342b2d31c2a9d1fbb2161c484bf587e970e7faf620af0b87"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\levels\\t8.10d",
+      "bytes": 40576,
+      "sha256": "085afe0d7e24b5516884f2ab06e2033efdac1ea1ae88922fd29294eea1bc0893",
+      "claimed": "085afe0d7e24b5516884f2ab06e2033efdac1ea1ae88922fd29294eea1bc0893"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\levels\\t9.10d",
+      "bytes": 40576,
+      "sha256": "260dd9548439cbf1321149dd3881e888a7198120ff5cedbcf77aa9fe5590b652",
+      "claimed": "260dd9548439cbf1321149dd3881e888a7198120ff5cedbcf77aa9fe5590b652"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\adjudicated-local-cuts.vibe",
+      "bytes": 1462,
+      "sha256": "ca5c448420743053eece7eeabc7f53cd3ca52f21536b1519684f1dd3f8eb0cb9",
+      "claimed": "ca5c448420743053eece7eeabc7f53cd3ca52f21536b1519684f1dd3f8eb0cb9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\apposition.py",
+      "bytes": 2553,
+      "sha256": "273fb36bf5150fb1a3c2d3b4ec72df5c27ba2b1a19d9244f56458634b0b3480c",
+      "claimed": "273fb36bf5150fb1a3c2d3b4ec72df5c27ba2b1a19d9244f56458634b0b3480c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\audit.py",
+      "bytes": 4695,
+      "sha256": "42b62ac4ab1df0a29b1ad35b519cd93eac68265497765e6f8cb317860642236c",
+      "claimed": "42b62ac4ab1df0a29b1ad35b519cd93eac68265497765e6f8cb317860642236c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\author.py",
+      "bytes": 10105,
+      "sha256": "5e21f8e993f74163d4e269a78bd2e9eed68c5ecf138ca4d65b0cced6bb29ebbc",
+      "claimed": "5e21f8e993f74163d4e269a78bd2e9eed68c5ecf138ca4d65b0cced6bb29ebbc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\canal.vibe",
+      "bytes": 85898,
+      "sha256": "cb93a2070e78d4f4fec91882d9ec4480c883ed362373920afb6194b4c417edd2",
+      "claimed": "cb93a2070e78d4f4fec91882d9ec4480c883ed362373920afb6194b4c417edd2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\classify.py",
+      "bytes": 3194,
+      "sha256": "08d36a9fda0abe5e11208ca33609c25eb2752768c51805a8a26574a8c72755c5",
+      "claimed": "08d36a9fda0abe5e11208ca33609c25eb2752768c51805a8a26574a8c72755c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\construct.py",
+      "bytes": 10571,
+      "sha256": "f7c59ab04418d716c617e1e7186dae8e1b14c8486b64bc272e4e3216d12f4d2c",
+      "claimed": "f7c59ab04418d716c617e1e7186dae8e1b14c8486b64bc272e4e3216d12f4d2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\corridors.py",
+      "bytes": 4808,
+      "sha256": "2c097307eac6d52ff8c50fdd7e0b2481700e5a564de9441e768827b8ddd8b259",
+      "claimed": "2c097307eac6d52ff8c50fdd7e0b2481700e5a564de9441e768827b8ddd8b259"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\cut_replay.py",
+      "bytes": 6770,
+      "sha256": "f519b10d07fc082ee6ea3c94810646940f9981daafdbb662cb13078f03777910",
+      "claimed": "f519b10d07fc082ee6ea3c94810646940f9981daafdbb662cb13078f03777910"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\diag.vibe",
+      "bytes": 1628667,
+      "sha256": "5bd02c1e73c739e217d02717d9e9a4f1227679e2863838e0ff1bf1bbacc9b60f",
+      "claimed": "5bd02c1e73c739e217d02717d9e9a4f1227679e2863838e0ff1bf1bbacc9b60f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\enucleated.vibe",
+      "bytes": 38430,
+      "sha256": "138102ef12fca4d56f0ab89a2b8d22f04fcaed0c1eb80833e00923a43e9c3369",
+      "claimed": "138102ef12fca4d56f0ab89a2b8d22f04fcaed0c1eb80833e00923a43e9c3369"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\exact-cuts.vibe",
+      "bytes": 882,
+      "sha256": "71e3df5c8f0b6977533f35a3922b9a7082c425621ffbad36b8dc51277e77505c",
+      "claimed": "71e3df5c8f0b6977533f35a3922b9a7082c425621ffbad36b8dc51277e77505c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\exact_planar_union.py",
+      "bytes": 4735,
+      "sha256": "8bcf62109a2312921e4213d6f4c872b6bcb761a4f34853bb9948064b5c6b1930",
+      "claimed": "8bcf62109a2312921e4213d6f4c872b6bcb761a4f34853bb9948064b5c6b1930"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\foramina.vibe",
+      "bytes": 214700,
+      "sha256": "2a3a3f53d3a40bef1dd7d3fd357d9994e1cbe09119bb94b85059e1e58ee9a0b9",
+      "claimed": "2a3a3f53d3a40bef1dd7d3fd357d9994e1cbe09119bb94b85059e1e58ee9a0b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\foraminal_proof.py",
+      "bytes": 3776,
+      "sha256": "cca5b6ff7002b167bb1bd5b26c1bc2a669c8286f844d0b447b5961041c93a581",
+      "claimed": "cca5b6ff7002b167bb1bd5b26c1bc2a669c8286f844d0b447b5961041c93a581"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\intact-local.vibe",
+      "bytes": 17110,
+      "sha256": "084a2bcbed9cce82a14c4cb790c789e445f29075eddc08fc52bab7310646533e",
+      "claimed": "084a2bcbed9cce82a14c4cb790c789e445f29075eddc08fc52bab7310646533e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\intact.vibe",
+      "bytes": 1620456,
+      "sha256": "50217eacff5488ede4b09c41639bfb96a9118c0a415c27116c13af60438e817e",
+      "claimed": "50217eacff5488ede4b09c41639bfb96a9118c0a415c27116c13af60438e817e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\primary.vibe",
+      "bytes": 1652449,
+      "sha256": "0ff755609889af9874affbc52a67d46a913d4d92b761d0a64dce02a69aa1af40",
+      "claimed": "0ff755609889af9874affbc52a67d46a913d4d92b761d0a64dce02a69aa1af40"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\release.py",
+      "bytes": 18687,
+      "sha256": "d23e4fc1cb0360d84ebc723cf54d911eca720774655ef24b5cc08a10a3c7efbd",
+      "claimed": "d23e4fc1cb0360d84ebc723cf54d911eca720774655ef24b5cc08a10a3c7efbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\semantics.py",
+      "bytes": 9924,
+      "sha256": "22f0b6e9f2a55a1c3090a6eddcbfa8cc214640f15c250ad6fe30554d600367f1",
+      "claimed": "22f0b6e9f2a55a1c3090a6eddcbfa8cc214640f15c250ad6fe30554d600367f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\signed_routes.py",
+      "bytes": 3178,
+      "sha256": "51863a9e46731c92c20b3c56ffc3727ac73dec733a9a425c1a906b22c7eae0d4",
+      "claimed": "51863a9e46731c92c20b3c56ffc3727ac73dec733a9a425c1a906b22c7eae0d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\authoring\\witness.vibe",
+      "bytes": 1623490,
+      "sha256": "24bf53b5d91fd078b20640e4085dba99f06148f8024797a6cc03482fa933fe76",
+      "claimed": "24bf53b5d91fd078b20640e4085dba99f06148f8024797a6cc03482fa933fe76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\preview\\front-view-assumed.png",
+      "bytes": 299135,
+      "sha256": "a3436811c9c120a2668609458cdc67bcd244d32a6767c9ad525cc7a0f491fef9",
+      "claimed": "a3436811c9c120a2668609458cdc67bcd244d32a6767c9ad525cc7a0f491fef9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\preview\\review-receipt.json",
+      "bytes": 3874,
+      "sha256": "08dbc63a66c555400932497f2f5cc05a56fc5aa2e438f82d0a0f51935ec31ea3",
+      "claimed": "08dbc63a66c555400932497f2f5cc05a56fc5aa2e438f82d0a0f51935ec31ea3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\preview\\side-view-assumed.png",
+      "bytes": 375647,
+      "sha256": "9a04cf98c399e47f2d5b8b064809189e26e4b5c486dd67e3ef774347373392a6",
+      "claimed": "9a04cf98c399e47f2d5b8b064809189e26e4b5c486dd67e3ef774347373392a6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\preview\\three-quarter-view-assumed.png",
+      "bytes": 353500,
+      "sha256": "2bc1cd49f08ffc08ae1b86ee988ca5babb9d6deda9e40edd30954071729b8eba",
+      "claimed": "2bc1cd49f08ffc08ae1b86ee988ca5babb9d6deda9e40edd30954071729b8eba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\focused-disc-preview\\front-view-assumed.png",
+      "bytes": 88788,
+      "sha256": "8483fe9cb9fbffaeee0d28dba7d5247cbe7cc1228a21a366f9c4badabbdd81cd",
+      "claimed": "8483fe9cb9fbffaeee0d28dba7d5247cbe7cc1228a21a366f9c4badabbdd81cd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\focused-disc-preview\\review-receipt.json",
+      "bytes": 3775,
+      "sha256": "fa955a72d1a18e0b0439157345783231ca6b82f348be4585f88c023be6082127",
+      "claimed": "fa955a72d1a18e0b0439157345783231ca6b82f348be4585f88c023be6082127"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\focused-disc-preview\\side-view-assumed.png",
+      "bytes": 90523,
+      "sha256": "9760ca082fa8516278a3ba9c774b9038de6a4b12de12434fd6905f5e49a5be2d",
+      "claimed": "9760ca082fa8516278a3ba9c774b9038de6a4b12de12434fd6905f5e49a5be2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\focused-disc-preview\\three-quarter-view-assumed.png",
+      "bytes": 90581,
+      "sha256": "6b9992a1064ca2040a0da4640c34037f5fc63d5013e5b5626bc4e49619691650",
+      "claimed": "6b9992a1064ca2040a0da4640c34037f5fc63d5013e5b5626bc4e49619691650"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\authorship.n3",
+      "bytes": 891,
+      "sha256": "6d112b66f5e9224afdca5f9e4ecb185b8369e71d9d492af55b5d171daeba8344",
+      "claimed": "6d112b66f5e9224afdca5f9e4ecb185b8369e71d9d492af55b5d171daeba8344"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\bilateral-foraminal-capsular-contact.json",
+      "bytes": 95307,
+      "sha256": "d607f6fd803df28b5e43381d2a684f3cfec7b33895820b694cbef2293940a933",
+      "claimed": "d607f6fd803df28b5e43381d2a684f3cfec7b33895820b694cbef2293940a933"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\disc-calibration.json",
+      "bytes": 11549,
+      "sha256": "d327595191d5723f72039f2da412a60733c652f14157e853c20a1419e51dce69",
+      "claimed": "d327595191d5723f72039f2da412a60733c652f14157e853c20a1419e51dce69"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\donor-metrology.json",
+      "bytes": 27219,
+      "sha256": "096b1fc92ce522ea72aaa54b3de032abc9230bc46df12d738fa9a4eae935cb81",
+      "claimed": "096b1fc92ce522ea72aaa54b3de032abc9230bc46df12d738fa9a4eae935cb81"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\element.n3",
+      "bytes": 156944,
+      "sha256": "bb2e50c4659077e09f050780b1ccea5e8166be82b05d5c06ad9f0cd9b309bc50",
+      "claimed": "bb2e50c4659077e09f050780b1ccea5e8166be82b05d5c06ad9f0cd9b309bc50"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\element.shacl.ttl",
+      "bytes": 765,
+      "sha256": "608f65937745201043a0db4c6294fe1dc64ace34876fe15dd3d82b3322f0ba81",
+      "claimed": "608f65937745201043a0db4c6294fe1dc64ace34876fe15dd3d82b3322f0ba81"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\element.shex",
+      "bytes": 541,
+      "sha256": "1602972be522869cdfb6126dd85497fd1a84722a47c0367d3b8f3737037ca3ce",
+      "claimed": "1602972be522869cdfb6126dd85497fd1a84722a47c0367d3b8f3737037ca3ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\endplate-contact-areas.json",
+      "bytes": 6800,
+      "sha256": "2e6a7b4b63fd293edf1412594317ca11dc813d2585f5631744a3626a0f26afe2",
+      "claimed": "2e6a7b4b63fd293edf1412594317ca11dc813d2585f5631744a3626a0f26afe2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\exact-foraminal-union-contours.json",
+      "bytes": 100259,
+      "sha256": "b4b8f501eb7a76ca7137c3083f58d9e3284f263b9f65447a9f810a97c797ff51",
+      "claimed": "b4b8f501eb7a76ca7137c3083f58d9e3284f263b9f65447a9f810a97c797ff51"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\manifest.q42.yaml",
+      "bytes": 1057,
+      "sha256": "b1deaac00841fa9a9d866b621ba68a0b98bcc04a519750897aa0c10680e557e5",
+      "claimed": "b1deaac00841fa9a9d866b621ba68a0b98bcc04a519750897aa0c10680e557e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\native-adjudicated-cut-replay.json",
+      "bytes": 10531,
+      "sha256": "3d735aa1f861e6a973f452f9ea60dd467aa76c55eb2d402da4f08a66a63213b6",
+      "claimed": "3d735aa1f861e6a973f452f9ea60dd467aa76c55eb2d402da4f08a66a63213b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\native-bilateral-foraminal-corridors.json",
+      "bytes": 200046,
+      "sha256": "af79ebc53832e3a4df648adf25a8d36d7e7914c96443c5f239e02f4082317543",
+      "claimed": "af79ebc53832e3a4df648adf25a8d36d7e7914c96443c5f239e02f4082317543"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\native-disc-and-endplate-audit.json",
+      "bytes": 30613,
+      "sha256": "5dfa3a21506b212626b1e90c08bb264310bbabe5ca8f77d717d8710d6b245145",
+      "claimed": "5dfa3a21506b212626b1e90c08bb264310bbabe5ca8f77d717d8710d6b245145"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\native-geometry-readback.json",
+      "bytes": 23633,
+      "sha256": "0668c4629325db0859d4ccaa6e86f1a8107a7b03ddadbd57ee5d30c86acfef43",
+      "claimed": "0668c4629325db0859d4ccaa6e86f1a8107a7b03ddadbd57ee5d30c86acfef43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\occupied-nucleus-cutaway-receipt.json",
+      "bytes": 3396,
+      "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d",
+      "claimed": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\partonomy-rules.n3",
+      "bytes": 317,
+      "sha256": "42f263a15ffb218af9945e06a5d8f01b5cc559cfebfd44f71b23d7181c69d4e4",
+      "claimed": "42f263a15ffb218af9945e06a5d8f01b5cc559cfebfd44f71b23d7181c69d4e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\physical-crossing-classification.json",
+      "bytes": 840,
+      "sha256": "29ad91f5ee89f4bffc2239062313fff717b98fa7d45a2dc5079233bb15e3acbf",
+      "claimed": "29ad91f5ee89f4bffc2239062313fff717b98fa7d45a2dc5079233bb15e3acbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\right-transverse-refinement.json",
+      "bytes": 4982,
+      "sha256": "c2c4553ee49141d969e2a6fb30945e45e7ad37dd7fe67a2560f09f1ddda03e5e",
+      "claimed": "c2c4553ee49141d969e2a6fb30945e45e7ad37dd7fe67a2560f09f1ddda03e5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\semantic-readback.json",
+      "bytes": 72263,
+      "sha256": "bfbc1ecbde80bbe0b19aa17988ea89e9f01f7f974060491eb31fec2d91e969cf",
+      "claimed": "bfbc1ecbde80bbe0b19aa17988ea89e9f01f7f974060491eb31fec2d91e969cf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\signed-routes-and-occupied-contrast.json",
+      "bytes": 13433,
+      "sha256": "a3c926a72ea785334d62cb8628f993b5b865c337db6530f708535745100a2823",
+      "claimed": "a3c926a72ea785334d62cb8628f993b5b865c337db6530f708535745100a2823"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\species.md",
+      "bytes": 217,
+      "sha256": "01e67fa02db1367800857a8c2ee868482cff448e8ca07ce9082ae876a38203f4",
+      "claimed": "01e67fa02db1367800857a8c2ee868482cff448e8ca07ce9082ae876a38203f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\semantics\\t6-t7-capsular-calibration.json",
+      "bytes": 2001,
+      "sha256": "60c30587377250e538a1f3233397c534f441363004f4da1915ce4f263630b010",
+      "claimed": "60c30587377250e538a1f3233397c534f441363004f4da1915ce4f263630b010"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\sections\\axial-t6-native-vertebral-canal.json",
+      "bytes": 1395,
+      "sha256": "3475bf02250745d8911e19dae3b018040d24437763773637026d8418a1be4964",
+      "claimed": "3475bf02250745d8911e19dae3b018040d24437763773637026d8418a1be4964"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\sections\\left-t6-t7-foramen-same-frame-lateral-window.json",
+      "bytes": 1421,
+      "sha256": "67db5f478c4425ca2ba08ff3c2dd00984e93d0c216db94a07df58b61de24f492",
+      "claimed": "67db5f478c4425ca2ba08ff3c2dd00984e93d0c216db94a07df58b61de24f492"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\sections\\right-t6-t7-foramen-same-frame-lateral-window.json",
+      "bytes": 1423,
+      "sha256": "29609c1c5120fe207a2835ba632cfe7e510182581e1a3150cfdb05305ca64900",
+      "claimed": "29609c1c5120fe207a2835ba632cfe7e510182581e1a3150cfdb05305ca64900"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\sections\\t6-t7-enucleated-disc-same-frame-sagittal-interface.json",
+      "bytes": 1411,
+      "sha256": "5257f51cd9045bdd1594bf5a77c0e10872b8cb6a2d254188d7315b42dd2e031c",
+      "claimed": "5257f51cd9045bdd1594bf5a77c0e10872b8cb6a2d254188d7315b42dd2e031c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\sections\\t6-t7-intact-nucleus-same-frame-sagittal-tissue.json",
+      "bytes": 1044,
+      "sha256": "eaa16bdaf3d6ce6991c141faa9dc824a614f4ea67c4dfa20920635d61b79b248",
+      "claimed": "eaa16bdaf3d6ce6991c141faa9dc824a614f4ea67c4dfa20920635d61b79b248"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\diagnostics\\axial-t6-vertebral-foramen-and-demifacets.json",
+      "bytes": 1372,
+      "sha256": "e3e6d23a617cb23271fe65ceeea45433545abe3e6a656055013f0e623e32bb60",
+      "claimed": "e3e6d23a617cb23271fe65ceeea45433545abe3e6a656055013f0e623e32bb60"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\diagnostics\\coronal-t1-t12-pedicles-and-costovertebral-facets.json",
+      "bytes": 1037,
+      "sha256": "31a95630e195a326c7487fbf02cef7b40c017170c748ab7bf146e9e919eda0b3",
+      "claimed": "31a95630e195a326c7487fbf02cef7b40c017170c748ab7bf146e9e919eda0b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\diagnostics\\midsagittal-t1-t12-vertebrae-and-discs.json",
+      "bytes": 1365,
+      "sha256": "3b2eeda18389b48eb611b583cd0c69ac42a3b05b9be844decf49e3c89f55514b",
+      "claimed": "3b2eeda18389b48eb611b583cd0c69ac42a3b05b9be844decf49e3c89f55514b"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.hmc",
+      "bytes": 66497407,
+      "sha256": "b487261d9952f336d64841ca7b21d2459593faf9ccf1d99e5099b0c0a554e6f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.hmc",
+      "bytes": 66497418,
+      "sha256": "e18a950a5b874c11bfa2c888410e1988bc9fb8afde0d6598e689dc6ea0ebf71a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\adjudicated-local-cuts\\source-leaf.hmc",
+      "bytes": 7190186,
+      "sha256": "08a3d13bc7cc3c1dfd235eef4f42268d7f2c7f2c7b8dc65f008e24437a3a17ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\diag\\source-leaf.hmc",
+      "bytes": 4396678,
+      "sha256": "cde77a000cb82c576f3249a88cdb92ee137af0421ce70ef430cc6853152046f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\exact-cuts\\source-leaf.hmc",
+      "bytes": 2537963,
+      "sha256": "8f9ff5d10d75adf506533c7750ab5a836ef137dc5cf6af6776ba198ad1fd8fee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\intact\\source-leaf.hmc",
+      "bytes": 7579278,
+      "sha256": "a2aa6a827fca7d6e1b8cfa679ec634275c02b9ef8e4280143de35bb38226b355"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\local-cuts\\source-leaf.hmc",
+      "bytes": 7190188,
+      "sha256": "9fc92a1233171fa6ae9a53ff5e8069c1fe3c1a47441a44e8e3b3b658d53c1d09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\primary\\source-leaf.hmc",
+      "bytes": 4716364,
+      "sha256": "2816a193156068102c47d6ffefbac5b3fe0b97ccd7f9fef1fe83fedd66cb6594"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\qualified-local-cuts\\source-leaf.hmc",
+      "bytes": 7190193,
+      "sha256": "dd4116d1a6f4abb1e51e2e693f7d991a0221c32d36775e3d3410691b99d0f4e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\witness\\source-leaf.hmc",
+      "bytes": 4417988,
+      "sha256": "414d5192055060cfc625cdf4512adf4caacd9c5bed80e27c71613fdce92172b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\canal\\source-leaf.hmc",
+      "bytes": 771713,
+      "sha256": "6e6552d2ce4997c27e83722829ac82d1dc9195b203c0a4d3d69f0c03d7bab653"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\diag\\source-leaf.hmc",
+      "bytes": 4396676,
+      "sha256": "e82fbdcb812d1081d006e2b0c426450afe547b5bf0daea48d0334da39040276f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\enucleated\\source-leaf.hmc",
+      "bytes": 4241048,
+      "sha256": "dd2fa6046370f3fdb7a4bc616d9e9f399901df7fb45fd87954cffd2f77e70288"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\focused-disc-clean\\source-leaf.hmc",
+      "bytes": 107630,
+      "sha256": "c33f8e1559f94fd471cb95da35433a0216d5e68ba94acb91620877fee61cf47d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\focused-disc-view\\source-leaf.hmc",
+      "bytes": 144496,
+      "sha256": "0bb813a921bbd3e0db6c8298421a4c96365582e4c69ff0a548bc35c66c04fc48"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\foramina\\source-leaf.hmc",
+      "bytes": 1070728,
+      "sha256": "173e5cb5fcd2846e623e3485d64e2a228a25af8a5dcdd3a054061ffa561188db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\intact\\source-leaf.hmc",
+      "bytes": 7579278,
+      "sha256": "9234249928a6117fbf1bacc933d392dd5fcc80f433e4c9f492d3bcafa0f65860"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\intact-local\\source-leaf.hmc",
+      "bytes": 3729071,
+      "sha256": "0421581aec2f58050050a90dc7d144e38ffcd7bc00253b13aedc94ee6d56d167"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\local-cuts\\source-leaf.hmc",
+      "bytes": 7190186,
+      "sha256": "9d41c24a0ea8b57356842b3890df2b94525cc763c813aab2ca6ff0739ca78b66"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\primary\\source-leaf.hmc",
+      "bytes": 4699970,
+      "sha256": "61f3ae1bc336efc9835071492c87adb57e458acb0f1a37874989643f782d4506"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\witness\\source-leaf.hmc",
+      "bytes": 4417992,
+      "sha256": "cf2e97eeed53789ea65f68a149c9f4ad811a51f533a1d27281b5c92f37fecbb0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\canal\\source-leaf.hmc",
+      "bytes": 771718,
+      "sha256": "ff49303830478e7d09bd5b5dacdd5ec4adfb8c4c8688253086e0e5a12f62dd83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\enucleated\\source-leaf.hmc",
+      "bytes": 4241048,
+      "sha256": "dd2fa6046370f3fdb7a4bc616d9e9f399901df7fb45fd87954cffd2f77e70288"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\foramina\\source-leaf.hmc",
+      "bytes": 734864,
+      "sha256": "3f449b8ea974f9ff6ac0f62ecc43ee01d7c22c7d5d3ea11235254e5051f17896"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\intact\\source-leaf.hmc",
+      "bytes": 7530122,
+      "sha256": "b05828b9918d72d37da511f4775f6aed729d8bd14de02e813df76744d0b25497"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\intact-local\\source-leaf.hmc",
+      "bytes": 3729071,
+      "sha256": "0421581aec2f58050050a90dc7d144e38ffcd7bc00253b13aedc94ee6d56d167"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\witness\\source-leaf.hmc",
+      "bytes": 4364737,
+      "sha256": "4fb97e81869588db37be2ee14183bc3d560571403192f2cef57ef196e71691d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\bone-fit\\source-leaf.hmc",
+      "bytes": 4307481,
+      "sha256": "823dd49311dd58278e0cb09bb3de64d00ff6cbd07d26f68863d906a9d875aaa1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\canal\\source-leaf.hmc",
+      "bytes": 771713,
+      "sha256": "5b351c000f6f02a53fa0e456f807d8b2812df661c9d8668238066823388fe1b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\enucleated\\source-leaf.hmc",
+      "bytes": 4241048,
+      "sha256": "dd2fa6046370f3fdb7a4bc616d9e9f399901df7fb45fd87954cffd2f77e70288"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\foramina\\source-leaf.hmc",
+      "bytes": 734862,
+      "sha256": "1efbfda788eec818180888cf5b0363b100c08f46e7ad6aa14694b8628933150b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\intact\\source-leaf.hmc",
+      "bytes": 7530122,
+      "sha256": "63e96c62d4057b18a0d30fa5d8529f2be8d926a5cd7658c580d32e2a7a346c39"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\witness\\source-leaf.hmc",
+      "bytes": 4364732,
+      "sha256": "578d5a23bc1e5d4f421d46139d5787bfc2e1705204d1787072ac8ca2e9e0827c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\facets-native\\witness\\source-leaf.hmc",
+      "bytes": 4417981,
+      "sha256": "a08ba1a4d5d1c65c84460e1ac2cacbf7c4eba9c0a1b2b6393a24ee64038cf4f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.hmc",
+      "bytes": 66497418,
+      "sha256": "e18a950a5b874c11bfa2c888410e1988bc9fb8afde0d6598e689dc6ea0ebf71a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\articulated-native\\witness\\source-leaf.hmc",
+      "bytes": 4364745,
+      "sha256": "9d22b15309408b8779f58374e90840faff3e4df4a6fad3bdd6eed213cbe16d0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\witness\\export\\t1.10d",
+      "bytes": 39232,
+      "sha256": "009282ac237b3638e581d6d42db813ecff4396210fa5d616e1a01a330ceaf853"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\witness\\export\\t10.10d",
+      "bytes": 41664,
+      "sha256": "fe67369bd533bfa781805ca5200187bc3d78fe7b6035143ddc8f5bb9a31af131"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\witness\\export\\t11.10d",
+      "bytes": 40576,
+      "sha256": "0748cd5cc350cc3ff3b328d54ed4ee0b3ee02c3d9ac03e4380aeb9ea296bfd94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\witness\\export\\t12.10d",
+      "bytes": 41664,
+      "sha256": "a9505497528ae1ee9408bfd789ce8f58be749b4cfdb756e528c456e31687f301"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\witness\\export\\t2.10d",
+      "bytes": 38720,
+      "sha256": "88967f40300e84837cb91be5f6201c5c2c2a07cc68977758a4a0565026452c58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\witness\\export\\t3.10d",
+      "bytes": 40320,
+      "sha256": "c2516628f4ba47b39f5d76d099130375e039098f0b26c1dbb31d914cb0cbc0fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\witness\\export\\t4.10d",
+      "bytes": 40064,
+      "sha256": "f5f62c507e187fa3185e19002b893d7c0f3ee987f38d0d5d096d4b62ed5f598a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\witness\\export\\t5.10d",
+      "bytes": 40320,
+      "sha256": "8eca0978a507322fe0c24a954e7c7b5d62b762b28a4e2b268ec0c47a2109f6f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\witness\\export\\t6.10d",
+      "bytes": 40576,
+      "sha256": "0a590ce5b721ac1f9539022d9478ca4aecbdddcb07347ac87745a86a57bb57f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\witness\\export\\t7.10d",
+      "bytes": 40576,
+      "sha256": "a6abca03b065c628342b2d31c2a9d1fbb2161c484bf587e970e7faf620af0b87"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\witness\\export\\t8.10d",
+      "bytes": 40576,
+      "sha256": "085afe0d7e24b5516884f2ab06e2033efdac1ea1ae88922fd29294eea1bc0893"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\witness\\export\\t9.10d",
+      "bytes": 40576,
+      "sha256": "260dd9548439cbf1321149dd3881e888a7198120ff5cedbcf77aa9fe5590b652"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\witness\\export\\witness.10d",
+      "bytes": 2257728,
+      "sha256": "0095a25c3825f6762b8215e116ecb6a2aaa125934b44fd3d6fd892f8c04bfef2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\primary\\export\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.10d",
+      "bytes": 2663680,
+      "sha256": "f57af398fc6d88ffe0bc24154b1bf57e6b21f63de22e7ffc57e8d2e90c603678"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\intact\\export\\intact.10d",
+      "bytes": 4099904,
+      "sha256": "432df326417b9c45efbf1948ef3e7736d0e7971bf6120a293e2cf953a0768f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\diag\\export\\diag.10d",
+      "bytes": 2504384,
+      "sha256": "408aa6b45a62b7331967202f48791674389a54d1d92524c484f1c6e835a5ab85"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\witness\\export\\t1.10d",
+      "bytes": 39232,
+      "sha256": "009282ac237b3638e581d6d42db813ecff4396210fa5d616e1a01a330ceaf853"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\witness\\export\\t10.10d",
+      "bytes": 41664,
+      "sha256": "fe67369bd533bfa781805ca5200187bc3d78fe7b6035143ddc8f5bb9a31af131"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\witness\\export\\t11.10d",
+      "bytes": 40576,
+      "sha256": "0748cd5cc350cc3ff3b328d54ed4ee0b3ee02c3d9ac03e4380aeb9ea296bfd94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\witness\\export\\t12.10d",
+      "bytes": 41664,
+      "sha256": "a9505497528ae1ee9408bfd789ce8f58be749b4cfdb756e528c456e31687f301"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\witness\\export\\t2.10d",
+      "bytes": 38720,
+      "sha256": "a3899adf136495844858347325403d6db3c8fa6c07ef24cd113dd5a156bb7d34"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\witness\\export\\t3.10d",
+      "bytes": 40320,
+      "sha256": "c2516628f4ba47b39f5d76d099130375e039098f0b26c1dbb31d914cb0cbc0fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\witness\\export\\t4.10d",
+      "bytes": 40064,
+      "sha256": "f5f62c507e187fa3185e19002b893d7c0f3ee987f38d0d5d096d4b62ed5f598a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\witness\\export\\t5.10d",
+      "bytes": 40320,
+      "sha256": "8eca0978a507322fe0c24a954e7c7b5d62b762b28a4e2b268ec0c47a2109f6f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\witness\\export\\t6.10d",
+      "bytes": 40576,
+      "sha256": "0a590ce5b721ac1f9539022d9478ca4aecbdddcb07347ac87745a86a57bb57f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\witness\\export\\t7.10d",
+      "bytes": 40576,
+      "sha256": "a6abca03b065c628342b2d31c2a9d1fbb2161c484bf587e970e7faf620af0b87"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\witness\\export\\t8.10d",
+      "bytes": 40576,
+      "sha256": "085afe0d7e24b5516884f2ab06e2033efdac1ea1ae88922fd29294eea1bc0893"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\witness\\export\\t9.10d",
+      "bytes": 40576,
+      "sha256": "260dd9548439cbf1321149dd3881e888a7198120ff5cedbcf77aa9fe5590b652"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\witness\\export\\witness.10d",
+      "bytes": 2257728,
+      "sha256": "2253583b4a54bacb6ab2e80722038d5a2a57f9717e6feb5d3b8cc93474848bfd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\primary\\export\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.10d",
+      "bytes": 2654464,
+      "sha256": "aadf8557f0b5c29d8667d92385b99b172401806c8829107cafb1b2eb0e2a9362"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\intact-local\\export\\intact-local.10d",
+      "bytes": 1852032,
+      "sha256": "c84db071c413e2342ffd5159c2971f9315c32fc4ba5648ef650bc4d6a07c635a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\intact\\export\\intact.10d",
+      "bytes": 4099904,
+      "sha256": "d684a43225e2cf8294058f0514227d7375a25c5a83afbf9ace8d2e742420d951"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\foramina\\export\\foramina.10d",
+      "bytes": 540416,
+      "sha256": "eb87520d8b26047e0000a437417eb5fc041243ddf20d5090a50d867821eb8d0b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\focused-disc-view\\export\\sagittal-t6-t7-disc-demonstration.10d",
+      "bytes": 76608,
+      "sha256": "7e59c4c3f72f1562b783c0fae31555237c88ca36c02195e9ee0b36ec73c54d68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\focused-disc-clean\\export\\sagittal-t6-t7-disc-demonstration.10d",
+      "bytes": 56000,
+      "sha256": "6cfe771f1e4c6f118e720c9fe6d8123a03851a1eb08012caa958b12b5cb00ce2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\enucleated\\export\\enucleated.10d",
+      "bytes": 2115968,
+      "sha256": "831959d28175a749eed9fc892d3cf7bd9f579d4bb2d96f19c36e3fdf556dd314"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\diag\\export\\diag.10d",
+      "bytes": 2504384,
+      "sha256": "157eecb2090f6c354f9e2b4f29033b24df7527e9dfaa4daf8076ae5f7a331b80"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\release-native\\canal\\export\\canal.10d",
+      "bytes": 383168,
+      "sha256": "937dfc53269c9b773fa5a4d6e18268b11bacee77d470486e93b47a4ddc66780b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\witness\\export\\t1.10d",
+      "bytes": 39232,
+      "sha256": "009282ac237b3638e581d6d42db813ecff4396210fa5d616e1a01a330ceaf853"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\witness\\export\\t10.10d",
+      "bytes": 41664,
+      "sha256": "fe67369bd533bfa781805ca5200187bc3d78fe7b6035143ddc8f5bb9a31af131"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\witness\\export\\t11.10d",
+      "bytes": 40576,
+      "sha256": "0748cd5cc350cc3ff3b328d54ed4ee0b3ee02c3d9ac03e4380aeb9ea296bfd94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\witness\\export\\t12.10d",
+      "bytes": 41664,
+      "sha256": "905e55205101913e18347904eeb7efa7a93828c2834f213d7f204e1720c1361f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\witness\\export\\t2.10d",
+      "bytes": 38720,
+      "sha256": "da3246d831e18917688670c69d249ca655e721d610537a54c966d93d33ec64c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\witness\\export\\t3.10d",
+      "bytes": 40320,
+      "sha256": "0e5289984e85df696833dfd27bc79a68c15407251fe1e2e0e4385b5dc16e9b4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\witness\\export\\t4.10d",
+      "bytes": 40064,
+      "sha256": "20e654ed2d8c56626881cd3d728bcc2f7244e2c10eae7283ece2619d1e272126"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\witness\\export\\t5.10d",
+      "bytes": 40320,
+      "sha256": "276875077c173dd11677ab190610583c07dcd754d9326fdf47eaa7065d58e4fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\witness\\export\\t6.10d",
+      "bytes": 40576,
+      "sha256": "599c629206549f5e231fd6ddc6c7faa0946f46bff757582ead0bb9a1e0d8dad1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\witness\\export\\t7.10d",
+      "bytes": 40576,
+      "sha256": "ac9169f3765618196726be624a18726444ef16b1d197d41a0a5c8baa8b1fc1f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\witness\\export\\t8.10d",
+      "bytes": 40576,
+      "sha256": "085afe0d7e24b5516884f2ab06e2033efdac1ea1ae88922fd29294eea1bc0893"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\witness\\export\\t9.10d",
+      "bytes": 40576,
+      "sha256": "4f10350cd560b25777d1f3bb38ddb61c60ad647badab349d5408afac77b1054f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\witness\\export\\witness.10d",
+      "bytes": 2227520,
+      "sha256": "59241780d7f2b704b9d2e55752ae2ef80a9a054953395b4b8687b4a383a8a4c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\intact-local\\export\\intact-local.10d",
+      "bytes": 1852032,
+      "sha256": "c84db071c413e2342ffd5159c2971f9315c32fc4ba5648ef650bc4d6a07c635a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\intact\\export\\intact.10d",
+      "bytes": 4069696,
+      "sha256": "f26c2c8978d6c124123b9b304b490222bc2e2379cd1b5fcbd7e9364cf4e20d39"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\foramina\\export\\foramina.10d",
+      "bytes": 368704,
+      "sha256": "c219868c2764c1f2c95214ea80d6e9c72d21627fa6da2c6756165e0804ee36f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\enucleated\\export\\enucleated.10d",
+      "bytes": 2115968,
+      "sha256": "831959d28175a749eed9fc892d3cf7bd9f579d4bb2d96f19c36e3fdf556dd314"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\paired-endplates\\canal\\export\\canal.10d",
+      "bytes": 383168,
+      "sha256": "2eaf24287593c8088599eba72cb6969f38817a2d1366473bfb1c2003b517f5bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\witness\\export\\t1.10d",
+      "bytes": 39232,
+      "sha256": "6c1c4c8be7cee6a9020b8ac9d4fa56def3d322dd907358225ec59c5c66cb7cb9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\witness\\export\\t10.10d",
+      "bytes": 41664,
+      "sha256": "f0e8e51b2a8eab27cfc5f45370952ccea6c90fc56fa78bd939766f0849dfb529"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\witness\\export\\t11.10d",
+      "bytes": 40576,
+      "sha256": "4ce590017740ce3ca36868de656a765c0c2cf33ab0e217fed67af4c707ccf079"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\witness\\export\\t12.10d",
+      "bytes": 41664,
+      "sha256": "409bea256047764664a580e588fb02db57c9959a3ed7522506d8c1fc0d6ee639"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\witness\\export\\t2.10d",
+      "bytes": 38720,
+      "sha256": "3cb0fb0d35587d2086c5791a29b2ca0d6e365fe31c486df70bad372d8730fe7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\witness\\export\\t3.10d",
+      "bytes": 40320,
+      "sha256": "3816eef2cd9305dbbec1fb4fee78ebb83a331a3d75ba1fc245d223a3c5b23866"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\witness\\export\\t4.10d",
+      "bytes": 40064,
+      "sha256": "5ea2e7e9a3cb5f605970226d1ed9da7c975a02d5ec261bd88253b09b64ee978d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\witness\\export\\t5.10d",
+      "bytes": 40320,
+      "sha256": "964a05fd4ecf6bd2831603c5dc4ff9b0d4797b8c04ef060dbfd1083072c104bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\witness\\export\\t6.10d",
+      "bytes": 40576,
+      "sha256": "3b83c57dad0025725c058f3c99a7520906842efa40e33575ff0d528984388759"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\witness\\export\\t7.10d",
+      "bytes": 40576,
+      "sha256": "10017e922b3798ee5fc36e9b1177425d22691531a998bb5538ce2b5c9b1994b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\witness\\export\\t8.10d",
+      "bytes": 40576,
+      "sha256": "52a56e3cb698511fbe85068397e90f2704987877d2a8df3564aa169f9123a0b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\witness\\export\\t9.10d",
+      "bytes": 40576,
+      "sha256": "ea94d4c2484115939f70403df5bbf855820c635f0cb509a98995bc485549038a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\witness\\export\\witness.10d",
+      "bytes": 2227520,
+      "sha256": "1346b7c1aa037a7d11590473ddbcf395be894a885ef6273d00a2940fd6055e9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\intact\\export\\intact.10d",
+      "bytes": 4069696,
+      "sha256": "66ea053b1014928e6b9ff467fab5b6334250e885039f427c0683b46b83b9808a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\foramina\\export\\foramina.10d",
+      "bytes": 368704,
+      "sha256": "829710b119985c4eaf8de40b2032b7e14ee2d901bf2b878e66c536d9c1d68feb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\enucleated\\export\\enucleated.10d",
+      "bytes": 2115968,
+      "sha256": "831959d28175a749eed9fc892d3cf7bd9f579d4bb2d96f19c36e3fdf556dd314"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\canal\\export\\canal.10d",
+      "bytes": 383168,
+      "sha256": "bda7debf2ec55da56ceeaec2af1dbee0f51ee1d80f84f2e9a48a150063fe7660"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\bone-fit\\export\\cortical-fit-reference.10d",
+      "bytes": 2454976,
+      "sha256": "66a203dba6a412f4d93d4bdd9ee698d4763fd2935a1b5aa5dfe3b534a69dbb4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\bone-fit\\export\\t1.10d",
+      "bytes": 73472,
+      "sha256": "edbaffec5597f179068057f4dab30ef1ea0331492f89263cedf51d3e6c8bce24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\bone-fit\\export\\t10.10d",
+      "bytes": 73728,
+      "sha256": "53ea08a556ec25806ce8f7421aebeb02c29095dc6850ee9a1b3f12632e0769b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\bone-fit\\export\\t11.10d",
+      "bytes": 73984,
+      "sha256": "f6ac215667708f6e71725c3bce26f95e63910738216081f260e42f34a601ed50"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\bone-fit\\export\\t12.10d",
+      "bytes": 76096,
+      "sha256": "3db904e3c0ee24087d58c29164f318f25c9fd4d677cdad3b2ac28735f252ff37"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\bone-fit\\export\\t2.10d",
+      "bytes": 38720,
+      "sha256": "0c87f93afb041db15df7c1bdf5dca425e2da5b27a748fbbe36c9d14df5e0fbef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\bone-fit\\export\\t3.10d",
+      "bytes": 40320,
+      "sha256": "fb2ca651714db5b912b3fabfc44effebbfec090ce01f6708a4e3dcb1b4c2e132"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\bone-fit\\export\\t4.10d",
+      "bytes": 40064,
+      "sha256": "3b852d0c955d3bfaa6b85c0e8afa7a721704edf9190caa8475eeba182efe2dbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\bone-fit\\export\\t5.10d",
+      "bytes": 73472,
+      "sha256": "236cd42dadcc2673c0801cf5b919fd9f4d17ed5c5d3271df8fb3c5740b076426"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\bone-fit\\export\\t6.10d",
+      "bytes": 73472,
+      "sha256": "3e62695634c96235a86f40e0c2ddd265d6d30115893db1d8e3db16bebbe4d9f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\bone-fit\\export\\t7.10d",
+      "bytes": 73472,
+      "sha256": "e7465c38cc6d197efd26948f8898baf61d1da626b7436a7a54e62a727c27abb4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\bone-fit\\export\\t8.10d",
+      "bytes": 73472,
+      "sha256": "2c0a3b569f584da599b11d625ec8f83617289ca8016a5e5858ada5fa689fcab9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\native\\bone-fit\\export\\t9.10d",
+      "bytes": 73472,
+      "sha256": "0fe43f54627b6141fe615acce96495488664ec8d5754c9aaef6875c94718eb23"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\facets-native\\witness\\export\\t1.10d",
+      "bytes": 39232,
+      "sha256": "009282ac237b3638e581d6d42db813ecff4396210fa5d616e1a01a330ceaf853"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\facets-native\\witness\\export\\t10.10d",
+      "bytes": 41664,
+      "sha256": "fe67369bd533bfa781805ca5200187bc3d78fe7b6035143ddc8f5bb9a31af131"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\facets-native\\witness\\export\\t11.10d",
+      "bytes": 40576,
+      "sha256": "0748cd5cc350cc3ff3b328d54ed4ee0b3ee02c3d9ac03e4380aeb9ea296bfd94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\facets-native\\witness\\export\\t12.10d",
+      "bytes": 41664,
+      "sha256": "a9505497528ae1ee9408bfd789ce8f58be749b4cfdb756e528c456e31687f301"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\facets-native\\witness\\export\\t2.10d",
+      "bytes": 38720,
+      "sha256": "da12dd3600c2b79d8729c6c7d046b5d6151ab6ec53d1e0a6a7d9783c6e496fa1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\facets-native\\witness\\export\\t3.10d",
+      "bytes": 40320,
+      "sha256": "76826c37d2feac160c58e09788be4d875b9f22a8aa559283d60b5484b8f6ea58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\facets-native\\witness\\export\\t4.10d",
+      "bytes": 40064,
+      "sha256": "f5f62c507e187fa3185e19002b893d7c0f3ee987f38d0d5d096d4b62ed5f598a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\facets-native\\witness\\export\\t5.10d",
+      "bytes": 40320,
+      "sha256": "8eca0978a507322fe0c24a954e7c7b5d62b762b28a4e2b268ec0c47a2109f6f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\facets-native\\witness\\export\\t6.10d",
+      "bytes": 40576,
+      "sha256": "0a590ce5b721ac1f9539022d9478ca4aecbdddcb07347ac87745a86a57bb57f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\facets-native\\witness\\export\\t7.10d",
+      "bytes": 40576,
+      "sha256": "a6abca03b065c628342b2d31c2a9d1fbb2161c484bf587e970e7faf620af0b87"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\facets-native\\witness\\export\\t8.10d",
+      "bytes": 40576,
+      "sha256": "085afe0d7e24b5516884f2ab06e2033efdac1ea1ae88922fd29294eea1bc0893"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\facets-native\\witness\\export\\t9.10d",
+      "bytes": 40576,
+      "sha256": "f2b12b685b2e538fd1b674ba6b7dcc0b870d58a44934fbc286ae16014504a16e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\facets-native\\witness\\export\\witness.10d",
+      "bytes": 2257728,
+      "sha256": "d31a93fee96ff2704d3b4102f0388946fa78371c1f0b0fa0ca6d300f03178e09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.10d",
+      "bytes": 2663680,
+      "sha256": "f57af398fc6d88ffe0bc24154b1bf57e6b21f63de22e7ffc57e8d2e90c603678"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.10d",
+      "bytes": 2663680,
+      "sha256": "f57af398fc6d88ffe0bc24154b1bf57e6b21f63de22e7ffc57e8d2e90c603678"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\levels\\t1.10d",
+      "bytes": 39232,
+      "sha256": "009282ac237b3638e581d6d42db813ecff4396210fa5d616e1a01a330ceaf853"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\levels\\t10.10d",
+      "bytes": 41664,
+      "sha256": "fe67369bd533bfa781805ca5200187bc3d78fe7b6035143ddc8f5bb9a31af131"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\levels\\t11.10d",
+      "bytes": 40576,
+      "sha256": "0748cd5cc350cc3ff3b328d54ed4ee0b3ee02c3d9ac03e4380aeb9ea296bfd94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\levels\\t12.10d",
+      "bytes": 41664,
+      "sha256": "a9505497528ae1ee9408bfd789ce8f58be749b4cfdb756e528c456e31687f301"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\levels\\t2.10d",
+      "bytes": 38720,
+      "sha256": "88967f40300e84837cb91be5f6201c5c2c2a07cc68977758a4a0565026452c58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\levels\\t3.10d",
+      "bytes": 40320,
+      "sha256": "c2516628f4ba47b39f5d76d099130375e039098f0b26c1dbb31d914cb0cbc0fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\levels\\t4.10d",
+      "bytes": 40064,
+      "sha256": "f5f62c507e187fa3185e19002b893d7c0f3ee987f38d0d5d096d4b62ed5f598a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\levels\\t5.10d",
+      "bytes": 40320,
+      "sha256": "8eca0978a507322fe0c24a954e7c7b5d62b762b28a4e2b268ec0c47a2109f6f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\levels\\t6.10d",
+      "bytes": 40576,
+      "sha256": "0a590ce5b721ac1f9539022d9478ca4aecbdddcb07347ac87745a86a57bb57f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\levels\\t7.10d",
+      "bytes": 40576,
+      "sha256": "a6abca03b065c628342b2d31c2a9d1fbb2161c484bf587e970e7faf620af0b87"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\levels\\t8.10d",
+      "bytes": 40576,
+      "sha256": "085afe0d7e24b5516884f2ab06e2033efdac1ea1ae88922fd29294eea1bc0893"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\levels\\t9.10d",
+      "bytes": 40576,
+      "sha256": "260dd9548439cbf1321149dd3881e888a7198120ff5cedbcf77aa9fe5590b652"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\registered-sources\\canal.10d",
+      "bytes": 383168,
+      "sha256": "937dfc53269c9b773fa5a4d6e18268b11bacee77d470486e93b47a4ddc66780b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\registered-sources\\diag.10d",
+      "bytes": 2504384,
+      "sha256": "408aa6b45a62b7331967202f48791674389a54d1d92524c484f1c6e835a5ab85"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\registered-sources\\enucleated.10d",
+      "bytes": 2115968,
+      "sha256": "831959d28175a749eed9fc892d3cf7bd9f579d4bb2d96f19c36e3fdf556dd314"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\registered-sources\\foramina.10d",
+      "bytes": 540416,
+      "sha256": "eb87520d8b26047e0000a437417eb5fc041243ddf20d5090a50d867821eb8d0b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\registered-sources\\intact-local.10d",
+      "bytes": 1852032,
+      "sha256": "c84db071c413e2342ffd5159c2971f9315c32fc4ba5648ef650bc4d6a07c635a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\registered-sources\\intact.10d",
+      "bytes": 4099904,
+      "sha256": "432df326417b9c45efbf1948ef3e7736d0e7971bf6120a293e2cf953a0768f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\registered-sources\\sagittal-t6-t7-disc-demonstration.10d",
+      "bytes": 56000,
+      "sha256": "6cfe771f1e4c6f118e720c9fe6d8123a03851a1eb08012caa958b12b5cb00ce2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\registered-sources\\witness.10d",
+      "bytes": 2257728,
+      "sha256": "0095a25c3825f6762b8215e116ecb6a2aaa125934b44fd3d6fd892f8c04bfef2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\levels\\t1.10d",
+      "bytes": 39232,
+      "sha256": "009282ac237b3638e581d6d42db813ecff4396210fa5d616e1a01a330ceaf853"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\levels\\t10.10d",
+      "bytes": 41664,
+      "sha256": "fe67369bd533bfa781805ca5200187bc3d78fe7b6035143ddc8f5bb9a31af131"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\levels\\t11.10d",
+      "bytes": 40576,
+      "sha256": "0748cd5cc350cc3ff3b328d54ed4ee0b3ee02c3d9ac03e4380aeb9ea296bfd94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\levels\\t12.10d",
+      "bytes": 41664,
+      "sha256": "a9505497528ae1ee9408bfd789ce8f58be749b4cfdb756e528c456e31687f301"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\levels\\t2.10d",
+      "bytes": 38720,
+      "sha256": "88967f40300e84837cb91be5f6201c5c2c2a07cc68977758a4a0565026452c58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\levels\\t3.10d",
+      "bytes": 40320,
+      "sha256": "c2516628f4ba47b39f5d76d099130375e039098f0b26c1dbb31d914cb0cbc0fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\levels\\t4.10d",
+      "bytes": 40064,
+      "sha256": "f5f62c507e187fa3185e19002b893d7c0f3ee987f38d0d5d096d4b62ed5f598a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\levels\\t5.10d",
+      "bytes": 40320,
+      "sha256": "8eca0978a507322fe0c24a954e7c7b5d62b762b28a4e2b268ec0c47a2109f6f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\levels\\t6.10d",
+      "bytes": 40576,
+      "sha256": "0a590ce5b721ac1f9539022d9478ca4aecbdddcb07347ac87745a86a57bb57f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\levels\\t7.10d",
+      "bytes": 40576,
+      "sha256": "a6abca03b065c628342b2d31c2a9d1fbb2161c484bf587e970e7faf620af0b87"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\levels\\t8.10d",
+      "bytes": 40576,
+      "sha256": "085afe0d7e24b5516884f2ab06e2033efdac1ea1ae88922fd29294eea1bc0893"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\levels\\t9.10d",
+      "bytes": 40576,
+      "sha256": "260dd9548439cbf1321149dd3881e888a7198120ff5cedbcf77aa9fe5590b652"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\registered-sources\\canal.10d",
+      "bytes": 383168,
+      "sha256": "937dfc53269c9b773fa5a4d6e18268b11bacee77d470486e93b47a4ddc66780b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\registered-sources\\diag.10d",
+      "bytes": 2504384,
+      "sha256": "408aa6b45a62b7331967202f48791674389a54d1d92524c484f1c6e835a5ab85"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\registered-sources\\enucleated.10d",
+      "bytes": 2115968,
+      "sha256": "831959d28175a749eed9fc892d3cf7bd9f579d4bb2d96f19c36e3fdf556dd314"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\registered-sources\\foramina.10d",
+      "bytes": 540416,
+      "sha256": "eb87520d8b26047e0000a437417eb5fc041243ddf20d5090a50d867821eb8d0b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\registered-sources\\intact-local.10d",
+      "bytes": 1852032,
+      "sha256": "c84db071c413e2342ffd5159c2971f9315c32fc4ba5648ef650bc4d6a07c635a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\registered-sources\\intact.10d",
+      "bytes": 4099904,
+      "sha256": "432df326417b9c45efbf1948ef3e7736d0e7971bf6120a293e2cf953a0768f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\registered-sources\\sagittal-t6-t7-disc-demonstration.10d",
+      "bytes": 56000,
+      "sha256": "6cfe771f1e4c6f118e720c9fe6d8123a03851a1eb08012caa958b12b5cb00ce2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\registered-sources\\witness.10d",
+      "bytes": 2257728,
+      "sha256": "0095a25c3825f6762b8215e116ecb6a2aaa125934b44fd3d6fd892f8c04bfef2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.10d",
+      "bytes": 2663680,
+      "sha256": "f57af398fc6d88ffe0bc24154b1bf57e6b21f63de22e7ffc57e8d2e90c603678"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\levels\\t1.10d",
+      "bytes": 39232,
+      "sha256": "009282ac237b3638e581d6d42db813ecff4396210fa5d616e1a01a330ceaf853"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\levels\\t10.10d",
+      "bytes": 41664,
+      "sha256": "fe67369bd533bfa781805ca5200187bc3d78fe7b6035143ddc8f5bb9a31af131"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\levels\\t11.10d",
+      "bytes": 40576,
+      "sha256": "0748cd5cc350cc3ff3b328d54ed4ee0b3ee02c3d9ac03e4380aeb9ea296bfd94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\levels\\t12.10d",
+      "bytes": 41664,
+      "sha256": "a9505497528ae1ee9408bfd789ce8f58be749b4cfdb756e528c456e31687f301"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\levels\\t2.10d",
+      "bytes": 38720,
+      "sha256": "88967f40300e84837cb91be5f6201c5c2c2a07cc68977758a4a0565026452c58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\levels\\t3.10d",
+      "bytes": 40320,
+      "sha256": "c2516628f4ba47b39f5d76d099130375e039098f0b26c1dbb31d914cb0cbc0fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\levels\\t4.10d",
+      "bytes": 40064,
+      "sha256": "f5f62c507e187fa3185e19002b893d7c0f3ee987f38d0d5d096d4b62ed5f598a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\levels\\t5.10d",
+      "bytes": 40320,
+      "sha256": "8eca0978a507322fe0c24a954e7c7b5d62b762b28a4e2b268ec0c47a2109f6f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\levels\\t6.10d",
+      "bytes": 40576,
+      "sha256": "0a590ce5b721ac1f9539022d9478ca4aecbdddcb07347ac87745a86a57bb57f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\levels\\t7.10d",
+      "bytes": 40576,
+      "sha256": "a6abca03b065c628342b2d31c2a9d1fbb2161c484bf587e970e7faf620af0b87"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\levels\\t8.10d",
+      "bytes": 40576,
+      "sha256": "085afe0d7e24b5516884f2ab06e2033efdac1ea1ae88922fd29294eea1bc0893"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\levels\\t9.10d",
+      "bytes": 40576,
+      "sha256": "260dd9548439cbf1321149dd3881e888a7198120ff5cedbcf77aa9fe5590b652"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\registered-sources\\canal.10d",
+      "bytes": 383168,
+      "sha256": "937dfc53269c9b773fa5a4d6e18268b11bacee77d470486e93b47a4ddc66780b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\registered-sources\\diag.10d",
+      "bytes": 2504384,
+      "sha256": "408aa6b45a62b7331967202f48791674389a54d1d92524c484f1c6e835a5ab85"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\registered-sources\\enucleated.10d",
+      "bytes": 2115968,
+      "sha256": "831959d28175a749eed9fc892d3cf7bd9f579d4bb2d96f19c36e3fdf556dd314"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\registered-sources\\foramina.10d",
+      "bytes": 540416,
+      "sha256": "eb87520d8b26047e0000a437417eb5fc041243ddf20d5090a50d867821eb8d0b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\registered-sources\\intact-local.10d",
+      "bytes": 1852032,
+      "sha256": "c84db071c413e2342ffd5159c2971f9315c32fc4ba5648ef650bc4d6a07c635a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\registered-sources\\intact.10d",
+      "bytes": 4099904,
+      "sha256": "432df326417b9c45efbf1948ef3e7736d0e7971bf6120a293e2cf953a0768f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\registered-sources\\sagittal-t6-t7-disc-demonstration.10d",
+      "bytes": 56000,
+      "sha256": "6cfe771f1e4c6f118e720c9fe6d8123a03851a1eb08012caa958b12b5cb00ce2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\registered-sources\\witness.10d",
+      "bytes": 2257728,
+      "sha256": "0095a25c3825f6762b8215e116ecb6a2aaa125934b44fd3d6fd892f8c04bfef2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.10d",
+      "bytes": 2663680,
+      "sha256": "f57af398fc6d88ffe0bc24154b1bf57e6b21f63de22e7ffc57e8d2e90c603678"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\levels\\t1.10d",
+      "bytes": 39232,
+      "sha256": "009282ac237b3638e581d6d42db813ecff4396210fa5d616e1a01a330ceaf853"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\levels\\t10.10d",
+      "bytes": 41664,
+      "sha256": "fe67369bd533bfa781805ca5200187bc3d78fe7b6035143ddc8f5bb9a31af131"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\levels\\t11.10d",
+      "bytes": 40576,
+      "sha256": "0748cd5cc350cc3ff3b328d54ed4ee0b3ee02c3d9ac03e4380aeb9ea296bfd94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\levels\\t12.10d",
+      "bytes": 41664,
+      "sha256": "a9505497528ae1ee9408bfd789ce8f58be749b4cfdb756e528c456e31687f301"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\levels\\t2.10d",
+      "bytes": 38720,
+      "sha256": "88967f40300e84837cb91be5f6201c5c2c2a07cc68977758a4a0565026452c58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\levels\\t3.10d",
+      "bytes": 40320,
+      "sha256": "c2516628f4ba47b39f5d76d099130375e039098f0b26c1dbb31d914cb0cbc0fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\levels\\t4.10d",
+      "bytes": 40064,
+      "sha256": "f5f62c507e187fa3185e19002b893d7c0f3ee987f38d0d5d096d4b62ed5f598a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\levels\\t5.10d",
+      "bytes": 40320,
+      "sha256": "8eca0978a507322fe0c24a954e7c7b5d62b762b28a4e2b268ec0c47a2109f6f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\levels\\t6.10d",
+      "bytes": 40576,
+      "sha256": "0a590ce5b721ac1f9539022d9478ca4aecbdddcb07347ac87745a86a57bb57f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\levels\\t7.10d",
+      "bytes": 40576,
+      "sha256": "a6abca03b065c628342b2d31c2a9d1fbb2161c484bf587e970e7faf620af0b87"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\levels\\t8.10d",
+      "bytes": 40576,
+      "sha256": "085afe0d7e24b5516884f2ab06e2033efdac1ea1ae88922fd29294eea1bc0893"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\levels\\t9.10d",
+      "bytes": 40576,
+      "sha256": "260dd9548439cbf1321149dd3881e888a7198120ff5cedbcf77aa9fe5590b652"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\registered-sources\\canal.10d",
+      "bytes": 383168,
+      "sha256": "937dfc53269c9b773fa5a4d6e18268b11bacee77d470486e93b47a4ddc66780b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\registered-sources\\diag.10d",
+      "bytes": 2504384,
+      "sha256": "408aa6b45a62b7331967202f48791674389a54d1d92524c484f1c6e835a5ab85"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\registered-sources\\enucleated.10d",
+      "bytes": 2115968,
+      "sha256": "831959d28175a749eed9fc892d3cf7bd9f579d4bb2d96f19c36e3fdf556dd314"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\registered-sources\\foramina.10d",
+      "bytes": 540416,
+      "sha256": "eb87520d8b26047e0000a437417eb5fc041243ddf20d5090a50d867821eb8d0b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\registered-sources\\intact-local.10d",
+      "bytes": 1852032,
+      "sha256": "c84db071c413e2342ffd5159c2971f9315c32fc4ba5648ef650bc4d6a07c635a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\registered-sources\\intact.10d",
+      "bytes": 4099904,
+      "sha256": "432df326417b9c45efbf1948ef3e7736d0e7971bf6120a293e2cf953a0768f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\registered-sources\\sagittal-t6-t7-disc-demonstration.10d",
+      "bytes": 56000,
+      "sha256": "6cfe771f1e4c6f118e720c9fe6d8123a03851a1eb08012caa958b12b5cb00ce2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\registered-sources\\witness.10d",
+      "bytes": 2257728,
+      "sha256": "0095a25c3825f6762b8215e116ecb6a2aaa125934b44fd3d6fd892f8c04bfef2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\articulated-native\\witness\\export\\t1.10d",
+      "bytes": 39232,
+      "sha256": "009282ac237b3638e581d6d42db813ecff4396210fa5d616e1a01a330ceaf853"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\articulated-native\\witness\\export\\t10.10d",
+      "bytes": 41664,
+      "sha256": "fe67369bd533bfa781805ca5200187bc3d78fe7b6035143ddc8f5bb9a31af131"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\articulated-native\\witness\\export\\t11.10d",
+      "bytes": 40576,
+      "sha256": "0748cd5cc350cc3ff3b328d54ed4ee0b3ee02c3d9ac03e4380aeb9ea296bfd94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\articulated-native\\witness\\export\\t12.10d",
+      "bytes": 41664,
+      "sha256": "a9505497528ae1ee9408bfd789ce8f58be749b4cfdb756e528c456e31687f301"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\articulated-native\\witness\\export\\t2.10d",
+      "bytes": 38720,
+      "sha256": "da12dd3600c2b79d8729c6c7d046b5d6151ab6ec53d1e0a6a7d9783c6e496fa1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\articulated-native\\witness\\export\\t3.10d",
+      "bytes": 40320,
+      "sha256": "76826c37d2feac160c58e09788be4d875b9f22a8aa559283d60b5484b8f6ea58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\articulated-native\\witness\\export\\t4.10d",
+      "bytes": 40064,
+      "sha256": "f5f62c507e187fa3185e19002b893d7c0f3ee987f38d0d5d096d4b62ed5f598a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\articulated-native\\witness\\export\\t5.10d",
+      "bytes": 40320,
+      "sha256": "8eca0978a507322fe0c24a954e7c7b5d62b762b28a4e2b268ec0c47a2109f6f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\articulated-native\\witness\\export\\t6.10d",
+      "bytes": 40576,
+      "sha256": "6fa295d4ed9dec36dbc5cee93f53bef779a337c4c7ee6c3cdbb0820ff11d581d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\articulated-native\\witness\\export\\t7.10d",
+      "bytes": 40576,
+      "sha256": "ac9169f3765618196726be624a18726444ef16b1d197d41a0a5c8baa8b1fc1f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\articulated-native\\witness\\export\\t8.10d",
+      "bytes": 40576,
+      "sha256": "085afe0d7e24b5516884f2ab06e2033efdac1ea1ae88922fd29294eea1bc0893"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\articulated-native\\witness\\export\\t9.10d",
+      "bytes": 40576,
+      "sha256": "f2b12b685b2e538fd1b674ba6b7dcc0b870d58a44934fbc286ae16014504a16e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\articulated-native\\witness\\export\\witness.10d",
+      "bytes": 2227520,
+      "sha256": "e6d19c20416286d7a44c51702a438c5954bce84875bf9bd6f7bce2bd49286615"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical\\element.q42",
+      "bytes": 19612,
+      "sha256": "e15f88e4d040fd53b66f92c13edd5a47e3cc80c7fcbb3bc5061c7e4657e1f514"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.q42",
+      "bytes": 19612,
+      "sha256": "d7ec72a5997c6c6b283aafebfe2a90286880b14c821d07f063219b15ad3b8813"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\element.q42",
+      "bytes": 19627,
+      "sha256": "3be85485d8031a9a1abec200db9ae0730dd34d2b8ef147f0d4100fa87a02e19e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.q42",
+      "bytes": 19627,
+      "sha256": "b9cc1397d7b950de8e5be155b5730a9e9dbcedaade01f9974e29f32f0d9faafd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified\\element.q42",
+      "bytes": 19589,
+      "sha256": "11756e5df36abfb4f27c59a981a11adb933767d06cbdb0eeb27aa78dcd2d7e3d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.q42",
+      "bytes": 19589,
+      "sha256": "2d320a9a03b326a3181d208fc8fd64c97d599c13a8bd02dd9d06e98f1e417898"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\element.q42",
+      "bytes": 19627,
+      "sha256": "830ab6fba1094c9c772ee631e8256443ee70291ef0159ff7659af440bb24e04f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.q42",
+      "bytes": 19627,
+      "sha256": "f9ee5fdb3be4b01f83e9e5badaec71e7d9dd4f81d4d10561ec13b611547764e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\element.q42",
+      "bytes": 19627,
+      "sha256": "830ab6fba1094c9c772ee631e8256443ee70291ef0159ff7659af440bb24e04f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.q42",
+      "bytes": 19627,
+      "sha256": "f9ee5fdb3be4b01f83e9e5badaec71e7d9dd4f81d4d10561ec13b611547764e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\element.q42",
+      "bytes": 19627,
+      "sha256": "830ab6fba1094c9c772ee631e8256443ee70291ef0159ff7659af440bb24e04f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.q42",
+      "bytes": 19627,
+      "sha256": "f9ee5fdb3be4b01f83e9e5badaec71e7d9dd4f81d4d10561ec13b611547764e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\element.q42",
+      "bytes": 20218,
+      "sha256": "55148fe79d61cacc7a276a9c89b660cbbc0ce1d103faee592eaf57d0b5b6d841"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\export\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.q42",
+      "bytes": 20218,
+      "sha256": "71fa379503d9dccae0e73960062c6fa66d5ac4220754df1a434b9d157d9faba4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\element.q42",
+      "bytes": 20218,
+      "sha256": "55148fe79d61cacc7a276a9c89b660cbbc0ce1d103faee592eaf57d0b5b6d841"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.q42",
+      "bytes": 20218,
+      "sha256": "71fa379503d9dccae0e73960062c6fa66d5ac4220754df1a434b9d157d9faba4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\element.q42",
+      "bytes": 19627,
+      "sha256": "3be85485d8031a9a1abec200db9ae0730dd34d2b8ef147f0d4100fa87a02e19e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\female-complete-t1-to-t12-thoracic-vertebrae-cortical-pedicles-costal-demifacets-and-eleven-intervertebral-discs-skl2.q42",
+      "bytes": 19627,
+      "sha256": "b9cc1397d7b950de8e5be155b5730a9e9dbcedaade01f9974e29f32f0d9faafd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\occupied-nucleus-cutaway-receipt.json",
+      "bytes": 3396,
+      "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\occupied-nucleus-cutaway-receipt.json",
+      "bytes": 3396,
+      "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\semantics\\occupied-nucleus-cutaway-receipt.json",
+      "bytes": 3396,
+      "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\semantics\\occupied-nucleus-cutaway-receipt.json",
+      "bytes": 3396,
+      "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\semantics\\occupied-nucleus-cutaway-receipt.json",
+      "bytes": 3396,
+      "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\semantics\\occupied-nucleus-cutaway-receipt.json",
+      "bytes": 3396,
+      "sha256": "51864c6f7d4299b228b2bac3e442aa6048fc458db6fd5c3afa078ba3f961a71d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\exact-cuts\\export\\diagnostics\\midsagittal-t1-t12-vertebrae-and-discs.json",
+      "bytes": 1365,
+      "sha256": "3b2eeda18389b48eb611b583cd0c69ac42a3b05b9be844decf49e3c89f55514b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\diagnostics\\midsagittal-t1-t12-vertebrae-and-discs.json",
+      "bytes": 1365,
+      "sha256": "3b2eeda18389b48eb611b583cd0c69ac42a3b05b9be844decf49e3c89f55514b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\diagnostics\\midsagittal-t1-t12-vertebrae-and-discs.json",
+      "bytes": 1365,
+      "sha256": "3b2eeda18389b48eb611b583cd0c69ac42a3b05b9be844decf49e3c89f55514b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\diagnostics\\midsagittal-t1-t12-vertebrae-and-discs.json",
+      "bytes": 1365,
+      "sha256": "3b2eeda18389b48eb611b583cd0c69ac42a3b05b9be844decf49e3c89f55514b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\diagnostics\\midsagittal-t1-t12-vertebrae-and-discs.json",
+      "bytes": 1365,
+      "sha256": "3b2eeda18389b48eb611b583cd0c69ac42a3b05b9be844decf49e3c89f55514b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\selected-native\\exact-cuts\\export\\diagnostics\\coronal-t1-t12-pedicles-and-costovertebral-facets.json",
+      "bytes": 1037,
+      "sha256": "31a95630e195a326c7487fbf02cef7b40c017170c748ab7bf146e9e919eda0b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\strict\\export\\diagnostics\\coronal-t1-t12-pedicles-and-costovertebral-facets.json",
+      "bytes": 1037,
+      "sha256": "31a95630e195a326c7487fbf02cef7b40c017170c748ab7bf146e9e919eda0b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-release\\export\\diagnostics\\coronal-t1-t12-pedicles-and-costovertebral-facets.json",
+      "bytes": 1037,
+      "sha256": "31a95630e195a326c7487fbf02cef7b40c017170c748ab7bf146e9e919eda0b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-qualified-calibration\\strict\\export\\diagnostics\\coronal-t1-t12-pedicles-and-costovertebral-facets.json",
+      "bytes": 1037,
+      "sha256": "31a95630e195a326c7487fbf02cef7b40c017170c748ab7bf146e9e919eda0b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\ax-thoracic-t1-t12-complete-r4\\canonical-final\\export\\diagnostics\\coronal-t1-t12-pedicles-and-costovertebral-facets.json",
+      "bytes": 1037,
+      "sha256": "31a95630e195a326c7487fbf02cef7b40c017170c748ab7bf146e9e919eda0b3"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}
